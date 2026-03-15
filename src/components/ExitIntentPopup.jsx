@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
+import { useLocation } from 'react-router-dom';
 
 // ─── Configurable constants ──────────────────────────
 const BADGE_TEXT = 'Exclusive Offer';
@@ -12,10 +13,15 @@ const FINE_PRINT = 'Apply this code at checkout. Valid for new customers. 6-mont
 const MOBILE_SCROLL_THRESHOLD = 100; // px scroll-up to trigger on mobile
 const MOBILE_TIME_THRESHOLD = 30000; // 30 seconds on page before mobile trigger
 
+const DISABLED_PATHS = ['/get-started', '/order-confirmed'];
+
 export default function ExitIntentPopup() {
+    const { pathname } = useLocation();
     const [isVisible, setIsVisible] = useState(false);
     const [copied, setCopied] = useState(false);
     const copiedTimeout = useRef(null);
+
+    if (DISABLED_PATHS.includes(pathname)) return null;
     const maxScrollY = useRef(0);
     const pageLoadTime = useRef(Date.now());
 
