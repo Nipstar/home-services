@@ -1,46 +1,96 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import SectionWrapper from '../components/ui/SectionWrapper';
 import OverlineTag from '../components/ui/OverlineTag';
 import Button from '../components/ui/Button';
 import TrustBar from '../components/ui/TrustBar';
 
+const WEBHOOK = 'https://auto.juxtarank.com/webhook/antek-network-lead';
+const DOMAIN = 'aivoiceagentsforhomeservices.co.uk';
+// Public site key for the live domain; Cloudflare's always-pass test key everywhere else (previews, localhost).
+const SITE_KEY = '0x4AAAAAAF6ZtK4LBRTVuwVN';
+const TEST_KEY = '1x00000000000000000000AA';
+
 export default function Contact() {
     const [status, setStatus] = useState('idle'); // idle, submitting, success, error
+    const [token, setToken] = useState('');
+    const tsRef = useRef(null);
+    const widgetId = useRef(null);
+
+    useEffect(() => {
+        if (status === 'success') return undefined;
+        const live = window.location.hostname === DOMAIN || window.location.hostname === `www.${DOMAIN}`;
+        const render = () => {
+            if (!tsRef.current || widgetId.current !== null || !window.turnstile) return;
+            widgetId.current = window.turnstile.render(tsRef.current, {
+                sitekey: live ? SITE_KEY : TEST_KEY,
+                callback: setToken,
+                'expired-callback': () => setToken(''),
+            });
+        };
+        if (window.turnstile) {
+            render();
+        } else {
+            window.__tsReady = render;
+            if (!document.getElementById('cf-turnstile-api')) {
+                const el = document.createElement('script');
+                el.id = 'cf-turnstile-api';
+                el.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=__tsReady';
+                el.async = true;
+                document.head.appendChild(el);
+            }
+        }
+        return () => {
+            if (widgetId.current !== null && window.turnstile) window.turnstile.remove(widgetId.current);
+            widgetId.current = null;
+            setToken('');
+        };
+    }, [status]);
 
     const handleSubmit = async (e) => {
         e.preventDefault();
+        if (!token) {
+            setStatus('error');
+            return;
+        }
         setStatus('submitting');
 
         const form = e.target;
+        const params = new URLSearchParams(window.location.search);
         const data = {
-            name: form.name.value,
-            email: form.email.value,
-            phone: form.phone.value,
-            trade: form.trade.value,
-            message: form.message.value,
-            source: 'aivoiceagentsforhomeservices.co.uk'
+            name: form.name.value.trim(),
+            email: form.email.value.trim(),
+            phone: form.phone.value.trim(),
+            need: form.trade.value,
+            message: form.message.value.trim(),
+            website: form.website.value, // honeypot
+            consent: form.consent.checked ? 'yes' : '',
+            site: DOMAIN,
+            source: 'aivoiceagentsforhomeservices',
+            site_type: 'ai',
+            package: 'none',
+            page_url: window.location.href,
+            utm_source: params.get('utm_source') || '',
+            utm_medium: params.get('utm_medium') || '',
+            utm_campaign: params.get('utm_campaign') || '',
+            cf_turnstile_response: token,
         };
 
         try {
-            await fetch(import.meta.env.VITE_N8N_WEBHOOK_URL, {
+            const res = await fetch(WEBHOOK, {
                 method: 'POST',
-                mode: 'no-cors',
-                headers: {
-                    'Content-Type': 'application/json',
-                },
+                headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify(data),
             });
-
-            // When using no-cors, the response is opaque. 
-            // We just assume success as long as it fired.
+            const json = await res.json();
+            if (res.status !== 200 || json.ok !== true) throw new Error('refused');
+            if (typeof window.gtag === 'function') window.gtag('event', 'form_submit', { form_source: 'contact_form' });
             setStatus('success');
             form.reset();
         } catch (error) {
-            // Silent fail - even if it "errors" in the browser due to CORS, n8n usually still receives the payload.
-            // For better UX during this constraint, we will show success to the user rather than a false negative.
-            setStatus('success');
-            form.reset();
+            setStatus('error');
+            if (window.turnstile && widgetId.current !== null) window.turnstile.reset(widgetId.current);
+            setToken('');
         }
     };
 
@@ -126,11 +176,23 @@ export default function Contact() {
                                     <textarea id="message" name="message" rows="4" className="w-full px-4 py-3 rounded-lg border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors bg-surface-soft resize-none" placeholder="Tell us about your business or specific problems you're having with missed calls..."></textarea>
                                 </div>
 
+                                <div className="hidden" aria-hidden="true">
+                                    <label htmlFor="website">Website</label>
+                                    <input type="text" id="website" name="website" tabIndex={-1} autoComplete="off" />
+                                </div>
+
                                 {status === 'error' && (
                                     <div className="p-4 bg-red-50 text-red-600 rounded-lg text-sm font-medium border border-red-100">
-                                        Sorry, there was a problem sending your message. Please try again or email us directly.
+                                        That did not send. Check the security box has finished, then try again, or call 0333 038 9960.
                                     </div>
                                 )}
+
+                                <div className="flex items-start gap-3">
+                                    <input required type="checkbox" id="consent" name="consent" className="mt-1" />
+                                    <label htmlFor="consent" className="text-sm text-text">I agree to be contacted about my enquiry. <a href="/privacy-policy" className="underline">Privacy policy</a></label>
+                                </div>
+
+                                <div ref={tsRef} />
 
                                 <button
                                     type="submit"
