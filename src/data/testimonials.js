@@ -12,6 +12,6 @@ export const testimonials = [
     {
         author: 'Mike R.',
         trade: '⚡ Electrician — Portsmouth',
-        quote: "Honestly thought it was a gimmick. Tried it for the free week and had three new jobs booked before I'd even set foot on site Monday morning. The AI sounds completely natural — my customers think I've hired a receptionist."
+        quote: "Honestly thought it was a gimmick... had three new jobs booked before I'd even set foot on site Monday morning. The AI sounds completely natural — my customers think I've hired a receptionist."
     }
 ];

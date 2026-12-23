@@ -137,7 +137,7 @@ export default function MissedCallsStats() {
 
                 <div className="max-w-4xl mx-auto mt-16 p-8 bg-dark rounded-3xl relative overflow-hidden text-center shadow-xl shadow-primary/20">
                     <h3 className="text-3xl font-display text-white mb-6">Stop contributing to these statistics.</h3>
-                    <Button href="/pricing" variant="primary">Try an AI Voice Agent Free</Button>
+                    <Button href="/pricing" variant="primary">See Plans &amp; Pricing</Button>
                 </div>
 
                 <div className="max-w-3xl mx-auto mt-16 pt-8 border-t border-border text-sm text-text leading-relaxed">
