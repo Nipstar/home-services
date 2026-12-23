@@ -105,7 +105,7 @@ export default function OrderConfirmed() {
                         <span className="flex items-center gap-1.5">🛡️ GDPR Compliant</span>
                         <span className="flex items-center gap-1.5">📞 UK Voice & Number</span>
                         <span className="flex items-center gap-1.5">🔓 No Contracts</span>
-                        <span className="flex items-center gap-1.5">⭐ Certified Retell AI Partner</span>
+                        <span className="flex items-center gap-1.5">⭐ Certified Retell Gold Partner</span>
                     </div>
                 </div>
             </SectionWrapper>

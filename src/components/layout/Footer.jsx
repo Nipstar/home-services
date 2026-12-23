@@ -62,7 +62,8 @@ export default function Footer() {
                     <div>
                         <h4 className="text-white font-semibold mb-6">Company</h4>
                         <ul className="space-y-4">
-                            <li><a href="https://antekautomation.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">About Antek &rarr;</a></li>
+                            <li><Link to="/about" className="hover:text-white transition-colors">About Us</Link></li>
+                            <li><a href="https://www.antekautomation.com/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Antek Automation &rarr;</a></li>
                             <li><Link to="/contact" className="hover:text-white transition-colors">Contact</Link></li>
                             <li><Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
                             <li><Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link></li>
@@ -88,7 +89,7 @@ export default function Footer() {
                 <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs md:text-sm">
                     <p>&copy; {new Date().getFullYear()} Antek Automation.</p>
                     <div className="flex flex-wrap justify-center gap-4 gap-y-2">
-                        <span className="flex items-center gap-1.5"><span className="text-primary-light">⭐</span> Certified Retell AI Partner</span>
+                        <span className="flex items-center gap-1.5"><span className="text-primary-light">⭐</span> Certified Retell Gold Partner</span>
                         <span className="hidden md:inline text-white/20">|</span>
                         <span className="flex items-center gap-1.5"><span className="text-success">🛡️</span> GDPR Compliant</span>
                         <span className="hidden md:inline text-white/20">|</span>

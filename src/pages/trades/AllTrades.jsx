@@ -5,16 +5,36 @@ import OverlineTag from '../../components/ui/OverlineTag';
 import Button from '../../components/ui/Button';
 import RichText from '../../components/ui/RichText';
 import { trades } from '../../data/trades';
+import { SITE_URL, breadcrumbs, graph } from '../../data/schema';
 
 export default function AllTrades() {
     const allTradesList = Object.values(trades);
+    const schema = graph(
+        breadcrumbs(['Trades', '/trades']),
+        {
+            "@type": "CollectionPage",
+            "name": "AI Voice Agents for Tradespeople",
+            "url": `${SITE_URL}/trades`,
+            "isPartOf": { "@id": `${SITE_URL}/#website` },
+            "mainEntity": {
+                "@type": "ItemList",
+                "itemListElement": allTradesList.map((trade, i) => ({
+                    "@type": "ListItem",
+                    "position": i + 1,
+                    "name": `AI Voice Agent for ${trade.name}`,
+                    "url": `${SITE_URL}/ai-voice-agent-for-${trade.slug}`
+                }))
+            }
+        }
+    );
 
     return (
         <>
             <SEOHead
                 title="AI Voice Agents for Tradespeople | Call Answering by Trade"
-                description="Find an AI voice agent built for your trade, from plumbers and electricians to builders and locksmiths. Calls answered 24/7, job details captured and work booked."
+                description="Find an AI voice agent built for your trade, from plumbers and electricians to builders and locksmiths. Calls answered 24/7 and job details captured."
                 path="/trades"
+                schema={schema}
             />
 
             {/* Hero */}

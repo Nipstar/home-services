@@ -5,6 +5,7 @@ import Button from '../ui/Button';
 import MissedCallsStack from '../hero/MissedCallsStack';
 import TrustBar from '../ui/TrustBar';
 import RichText from '../ui/RichText';
+import { article, breadcrumbs, graph } from '../../data/schema';
 
 export default function ProblemTemplate({
     title,
@@ -16,12 +17,10 @@ export default function ProblemTemplate({
     bulletPoints,
     slug
 }) {
-    const schema = {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": h1,
-        "description": description
-    };
+    const schema = graph(
+        breadcrumbs([h1, `/${slug}`]),
+        article({ headline: h1, description, path: `/${slug}` })
+    );
 
     return (
         <>
@@ -63,19 +62,19 @@ export default function ProblemTemplate({
 
                         {bulletPoints && bulletPoints.length > 0 && (
                             <div className="bg-surface-accent/30 p-8 rounded-2xl my-8 border border-primary/10">
-                                <h3 className="text-xl font-bold text-dark mb-4">The Reality Check:</h3>
+                                <h2 className="text-xl font-bold text-dark mb-4">The Reality Check:</h2>
                                 <ul className="space-y-4 m-0 p-0 list-none">
                                     {bulletPoints.map((point, index) => (
                                         <li key={index} className="flex gap-3 text-text">
                                             <span className="text-primary flex-shrink-0 mt-1">→</span>
-                                            <span>{point}</span>
+                                            <span><RichText text={point} /></span>
                                         </li>
                                     ))}
                                 </ul>
                             </div>
                         )}
 
-                        <h3 className="text-2xl font-display text-dark mt-10 mb-4">How AI Voice Agents Fix This</h3>
+                        <h2 className="text-2xl font-display text-dark mt-10 mb-4">How AI Voice Agents Fix This</h2>
                         <p className="text-text leading-relaxed">
                             You don't need a full-time receptionist. An AI voice agent answers your phone 24/7/365, holding natural conversations with your customers just like a real human. It captures their details, understands their problem, and texts you the summary instantly. You get to finish your job in peace, and your customer gets booked in instead of calling your competitor.
                         </p>
@@ -95,7 +94,7 @@ export default function ProblemTemplate({
                         From £97 a month, plus one-off setup from £497. 24/7 cover on every plan. No contracts, just 30 days' notice.
                     </p>
                     <div className="flex justify-center">
-                        <Button href="https://cal.com/antek-automation/30min" variant="secondary-light" className="bg-white !text-primary hover:!bg-white/90 !border-transparent">Book a 15-Min Demo</Button>
+                        <Button href="https://cal.com/antek-automation/30min" variant="secondary-light" className="bg-white !text-primary hover:!bg-white/90 !border-transparent">Book a Demo</Button>
                     </div>
                     <p className="text-white/80 text-sm mt-6">No credit card required for the demo.</p>
                 </div>

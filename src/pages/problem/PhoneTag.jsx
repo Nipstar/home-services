@@ -16,7 +16,7 @@ export default function PhoneTag() {
                 "By 9am the next morning, that customer has simply rung a different firm who answered on the first ring, and the job is gone. You've wasted time, headspace, and lost revenue, all because neither of you were free at the exact same moment. One fix is to have [enquiries called back in seconds](/speed-to-lead-tradesmen)."
             ]}
             bulletPoints={[
-                "Every round of phone tag drops the chance of closing the sale by over 40%",
+                "Every round of phone tag gives the customer another chance to book someone else",
                 "It looks disorganised to the customer, damaging trust before the job begins",
                 "It eats into your personal time — evenings are spent returning calls instead of relaxing",
                 "Modern customers simply do not have the patience for multi-day communication cycles"

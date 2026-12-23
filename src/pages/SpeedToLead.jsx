@@ -12,9 +12,9 @@ import ConversationMockup from '../components/hero/ConversationMockup';
 import { PhoneIcon, CoinIcon, CalendarIcon } from '../components/svg/FeatureIcons';
 import { speedToLeadFaqs } from '../data/faqs';
 import { bookingUrl } from '../data/pricing';
+import { breadcrumbs, service } from '../data/schema';
 import { trackMicroConversion } from '../utils/tracking';
 
-const SITE = 'https://www.aivoiceagentsforhomeservices.co.uk';
 const PATH = '/speed-to-lead-tradesmen';
 const CALL_BACK_DEMO = 'https://www.antekautomation.com/services/ai-voice-assistants#speed-to-lead';
 const description = 'Speed to lead for UK trades. An AI voice agent rings new website enquiries back in seconds, asks about the job and books it in while you stay on the tools.';
@@ -43,7 +43,7 @@ const sources = [
         heading: 'Paid adverts',
         iconBgClass: 'bg-[#F0FDFA]',
         icon: CoinIcon,
-        text: "You've already paid for the click. When the advert turns into an enquiry, the agent calls before they've filled in the next firm's form too."
+        text: "You've already paid for the click. When the advert turns into an enquiry, the agent calls before they've filled in the next firm's form too. The same goes for [leads you pay Checkatrade for](/checkatrade-leads-missing-calls)."
     }
 ];
 
@@ -59,20 +59,8 @@ export default function SpeedToLead() {
     const schema = {
         "@context": "https://schema.org",
         "@graph": [
-            {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                    { "@type": "ListItem", "position": 1, "name": "Home", "item": `${SITE}/` },
-                    { "@type": "ListItem", "position": 2, "name": "Speed to Lead for Tradesmen", "item": `${SITE}${PATH}` }
-                ]
-            },
-            {
-                "@type": "Service",
-                "name": "Speed to Lead for Tradesmen",
-                "description": description,
-                "areaServed": { "@type": "Country", "name": "United Kingdom" },
-                "provider": { "@type": "Organization", "name": "AI Voice Agents for Home Services" }
-            },
+            breadcrumbs(['Speed to Lead for Tradesmen', PATH]),
+            service({ name: 'Speed to Lead for Tradesmen', description, path: PATH }),
             {
                 "@type": "FAQPage",
                 "mainEntity": speedToLeadFaqs.map(faq => ({
@@ -87,7 +75,7 @@ export default function SpeedToLead() {
     return (
         <>
             <SEOHead
-                title="Speed to Lead for Tradesmen | Enquiries Called Back in Seconds"
+                title="Speed to Lead for Tradesmen | Called Back in Seconds"
                 description={description}
                 path={PATH}
                 schema={schema}
@@ -135,7 +123,7 @@ export default function SpeedToLead() {
                         A homeowner fills in your form at 9pm. You see it at 7am, but you're loading the van. You ring at 11am and they've already booked someone else.
                     </p>
                     <p>
-                        That wasn't a missed call, and it wasn't your price. You were just second. The person was ready to talk when they pressed send, and every hour after that gives another firm the chance to get there first.
+                        That wasn't a missed call, and it wasn't your price. You were just second. The person was ready to talk when they pressed send, and every hour after that gives another firm the chance to get there first. <RichText text="There's more on this in [why customers expect an instant response](/customer-expects-instant-response)." />
                     </p>
                     <p>
                         It's a different problem from a phone that rings out while you're working. If that's the bigger leak, start with <RichText text="[what missed calls cost you](/missed-calls-costing-tradesmen-money)" />.

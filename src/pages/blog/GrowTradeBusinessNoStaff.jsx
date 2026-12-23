@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import BlogTemplate from '../../components/layout/BlogTemplate';
 import { blogPosts } from '../../data/blog';
 
@@ -11,8 +12,8 @@ export default function GrowTradeBusinessNoStaff() {
             <p>Eventually, you run out of hours in the day. So how do you increase revenue when you can't work any harder, and you definitely don't want to hire employees?</p>
 
             <h2>1. The Premium Pricing Pivot</h2>
-            <p>If you are fully booked three weeks in advance, your prices are too low. It's a simple law of supply and demand. By systematically raising your prices by 10-15% every six months, you will lose the cheap, tyre-kicking customers (which is a good thing) and retain the clients who value quality.</p>
-            <p>You end up doing less work for exactly the same money, or the same amount of work for far more money. Quality over quantity is the only way to scale without staff.</p>
+            <p>If you are fully booked three weeks in advance, your prices may be too low. Try putting them up a little and see what happens to your bookings. You may lose some people who only wanted the cheapest quote, and keep the ones who value good work.</p>
+            <p>Done well, you earn the same from fewer jobs, or more from the same number.</p>
 
             <h2>2. Ruthless Triage of Leads</h2>
             <p>A major drain on your time is driving across town to quote a job, only to find out they have a budget of £500 for a £3,000 project. You must pre-qualify leads before you ever put the key in the van ignition.</p>
@@ -23,12 +24,12 @@ export default function GrowTradeBusinessNoStaff() {
             </ul>
 
             <h2>3. Automate Your Admin</h2>
-            <p>If you spend your evenings typing out invoices on Word, you are wasting your life. Use software like Tradify, Xero, or QuickBooks to instantly generate quotes on site on your tablet, convert them to invoices with one click, and automate late payment reminders.</p>
+            <p>If you spend your evenings typing out invoices on Word, there's a better way. Use software like Tradify, Xero, or QuickBooks to write quotes on site, turn them into invoices and send late payment reminders.</p>
 
             <h2>4. The "Virtual" Receptionist (AI)</h2>
             <p>The single biggest bottleneck for a sole trader is the telephone. If you're working, you can't answer it. If you answer it, you aren't working.</p>
-            <p>Hiring a human receptionist costs £25,000+ a year, plus National Insurance, pension, and holiday pay. An answering service costs £150+ a month and usually just takes a basic message.</p>
-            <p>An AI Voice Agent completely solves the staffing problem. From £97 a month plus setup, you employ a highly capable 'system' that handles your customers 24/7, books jobs, triages emergencies, and never calls in sick. It makes you look and operate like a massive firm, while retaining the freedom and margins of a one-man-band.</p>
+            <p>A full-time receptionist is a salary plus National Insurance, pension and holiday pay. A traditional answering service costs less, but often just takes a message. Here's how <Link to="/compare/answering-service-prices">answering service prices</Link> compare.</p>
+            <p>An AI voice agent covers the phone without the hire. <Link to="/pricing">Plans start from £97 a month</Link> plus setup, and it answers 24/7, books jobs and sorts emergencies from routine work. You keep the freedom of working for yourself, and callers still get an answer.</p>
         </BlogTemplate>
     );
 }

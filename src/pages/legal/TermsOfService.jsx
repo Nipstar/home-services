@@ -1,15 +1,14 @@
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../../components/layout/SEOHead';
 import SectionWrapper from '../../components/ui/SectionWrapper';
 
 export default function TermsOfService() {
     return (
         <>
-            <Helmet>
-                <html lang="en-GB" />
-                <title>Terms of Service | Antek Automation</title>
-                <meta name="description" content="Terms of Service and Business conditions for AI Voice Agents for Home Services." />
-                <link rel="canonical" href="https://www.aivoiceagentsforhomeservices.co.uk/terms" />
-            </Helmet>
+            <SEOHead
+                title="Terms of Service | Antek Automation"
+                description="Terms of Service and Business conditions for AI Voice Agents for Home Services."
+                path="/terms"
+            />
 
             <SectionWrapper bg="white" className="pt-12 md:pt-20 pb-20 border-b border-border">
                 <div className="max-w-3xl mx-auto prose prose-slate">

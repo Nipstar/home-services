@@ -16,9 +16,9 @@ export default function CustomerExpectsInstant() {
                 "You can't change consumer behaviour. Complaining about it won't pay the mortgage. The only solution is to adapt — by giving them the instant response they crave, without having to actually drop your tools to do it. For website enquiries, that means [speed to lead for tradesmen](/speed-to-lead-tradesmen)."
             ]}
             bulletPoints={[
-                "Consumers are 21x more likely to convert if they get a response within 5 minutes",
-                "Over 60% of consumers cite 'fast response times' as the primary reason they chose a service provider",
-                "Patience for 'leave a message' systems is at an all-time low across all demographics",
+                "Someone who has just rung or filled in a form is ready to talk now, and less so with every hour that passes",
+                "If two firms look equally good, the one that answers first gets to quote first",
+                "'Leave a message' asks the customer to do the waiting, when the next firm is one tap away",
                 "A fast response builds immediate trust — it proves you are reliable and professional before you've even picked up a spanner"
             ]}
         />

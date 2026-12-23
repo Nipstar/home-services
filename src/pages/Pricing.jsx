@@ -8,6 +8,7 @@ import FeatureComparison from '../components/pricing/FeatureComparison';
 import ChatbotCard from '../components/pricing/ChatbotCard';
 import { pricingFaqs } from '../data/faqs';
 import { plans } from '../data/pricing';
+import { SITE_URL, monthlyOffer } from '../data/schema';
 
 export default function Pricing() {
     const schema = {
@@ -25,14 +26,8 @@ export default function Pricing() {
                 "name": "AI Voice Agent for Tradespeople",
                 "description": "24/7 AI phone answering for UK tradespeople",
                 "brand": { "@type": "Brand", "name": "AI Voice Agents for Home Services" },
-                "offers": plans.filter(plan => plan.price).map(plan => ({
-                    "@type": "Offer",
-                    "name": plan.name,
-                    "price": plan.price.toString(),
-                    "priceCurrency": "GBP",
-                    "priceValidUntil": "2027-12-31",
-                    "availability": "https://schema.org/InStock"
-                }))
+                "image": `${SITE_URL}/og-image.png`,
+                "offers": plans.filter(plan => plan.price).map(monthlyOffer)
             },
             {
                 "@type": "FAQPage",
@@ -48,8 +43,8 @@ export default function Pricing() {
     return (
         <>
             <SEOHead
-                title="AI Voice Agent Plans for Tradespeople | From £97/mo | No Contracts"
-                description="Choose your AI phone answering plan. Answers every call, books jobs, texts you the details. Built for UK plumbers, electricians, builders. Live in 24 to 48 hours."
+                title="AI Voice Agent Plans for Tradespeople | From £97/mo"
+                description="Choose your AI phone answering plan. Answers every call, books jobs, texts you the details. Built for UK trades. Live in 24 to 48 hours."
                 schema={schema}
                 path="/pricing"
             />

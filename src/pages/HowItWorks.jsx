@@ -43,7 +43,7 @@ export default function HowItWorks() {
     return (
         <>
             <SEOHead
-                title="How AI Voice Agents Work for Tradespeople | Plain English Guide"
+                title="How AI Voice Agents Work for Tradespeople | UK Guide"
                 description="See how an AI receptionist for tradespeople answers a call, captures the job, books the work and alerts you. Plain English, no tech waffle."
                 schema={schema}
                 path="/how-ai-voice-agents-work"

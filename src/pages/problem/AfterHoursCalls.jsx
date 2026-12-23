@@ -11,6 +11,7 @@ import DoneForYou from '../../components/ui/DoneForYou';
 import MissedCallsStack from '../../components/hero/MissedCallsStack';
 import { PhoneIcon, CoinIcon, CalendarIcon, MicrophoneIcon, ClockIcon } from '../../components/svg/FeatureIcons';
 import { afterHoursFaqs } from '../../data/faqs';
+import { article, breadcrumbs, service } from '../../data/schema';
 
 const description = 'A call answering service for UK tradesmen that covers missed daytime calls, evenings, weekends and emergencies. Job details captured and urgent work flagged.';
 
@@ -59,11 +60,9 @@ export default function AfterHoursCalls() {
     const schema = {
         "@context": "https://schema.org",
         "@graph": [
-            {
-                "@type": "Article",
-                "headline": "Call Answering Service for Tradesmen",
-                "description": description
-            },
+            breadcrumbs(['Call Answering Service for Tradesmen', '/after-hours-calls-tradesmen']),
+            article({ headline: 'Call Answering Service for Tradesmen', description, path: '/after-hours-calls-tradesmen' }),
+            service({ name: 'Call Answering Service for Tradesmen', description, path: '/after-hours-calls-tradesmen' }),
             {
                 "@type": "FAQPage",
                 "mainEntity": afterHoursFaqs.map(faq => ({
@@ -78,7 +77,7 @@ export default function AfterHoursCalls() {
     return (
         <>
             <SEOHead
-                title="Call Answering Service for Tradesmen | After-Hours Calls Answered 24/7"
+                title="Call Answering Service for Tradesmen | 24/7 and After Hours"
                 description={description}
                 path="/after-hours-calls-tradesmen"
                 ogType="article"
@@ -222,7 +221,7 @@ export default function AfterHoursCalls() {
                         From £97 a month, plus one-off setup from £497. 24/7 cover on every plan. No contracts, just 30 days' notice.
                     </p>
                     <div className="flex justify-center">
-                        <Button href="https://cal.com/antek-automation/30min" variant="secondary-light" className="bg-white !text-primary hover:!bg-white/90 !border-transparent">Book a 15-Min Demo</Button>
+                        <Button href="https://cal.com/antek-automation/30min" variant="secondary-light" className="bg-white !text-primary hover:!bg-white/90 !border-transparent">Book a Demo</Button>
                     </div>
                     <p className="text-white/80 text-sm mt-6">No credit card required for the demo.</p>
                 </div>

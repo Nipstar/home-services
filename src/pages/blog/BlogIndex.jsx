@@ -3,14 +3,28 @@ import SEOHead from '../../components/layout/SEOHead';
 import SectionWrapper from '../../components/ui/SectionWrapper';
 import OverlineTag from '../../components/ui/OverlineTag';
 import { blogPosts } from '../../data/blog';
+import { SITE_URL, breadcrumbs, founderRef, graph, orgRef } from '../../data/schema';
 
 export default function BlogIndex() {
-    const schema = {
-        "@context": "https://schema.org",
-        "@type": "Blog",
-        "headline": "Business Advice for UK Tradesmen",
-        "description": "Practical guides, marketing tips, and technology advice for independent UK trades businesses."
-    };
+    const schema = graph(
+        breadcrumbs(['Blog', '/blog']),
+        {
+            "@type": "Blog",
+            "name": "Business Advice for UK Tradesmen",
+            "description": "Practical guides, marketing tips, and technology advice for independent UK trades businesses.",
+            "url": `${SITE_URL}/blog`,
+            "inLanguage": "en-GB",
+            "publisher": orgRef,
+            "blogPost": blogPosts.map(post => ({
+                "@type": "BlogPosting",
+                "headline": post.title,
+                "url": `${SITE_URL}/blog/${post.slug}`,
+                "datePublished": post.date,
+                "dateModified": post.updated,
+                "author": founderRef
+            }))
+        }
+    );
 
     return (
         <>
@@ -29,7 +43,7 @@ export default function BlogIndex() {
                         The Tradesman's Playbook
                     </h1>
                     <p className="text-xl text-text leading-relaxed">
-                        No corporate fluff. Just proven strategies on marketing, lead generation, and scaling your UK trade business without working 80-hour weeks.
+                        No corporate fluff. Just practical advice on marketing, lead generation, and scaling your UK trade business without working 80-hour weeks.
                     </p>
                 </div>
             </SectionWrapper>
@@ -60,7 +74,7 @@ export default function BlogIndex() {
 
                             <div className="flex items-center justify-between pt-6 border-t border-border mt-auto">
                                 <div className="text-sm text-text-light font-medium">
-                                    {new Date(post.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
+                                    {new Date(post.updated).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}
                                 </div>
                                 <div className="text-primary font-semibold group-hover:translate-x-1 transition-transform">
                                     Read article &rarr;

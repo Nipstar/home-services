@@ -7,6 +7,7 @@ import Button from '../components/ui/Button';
 import RichText from '../components/ui/RichText';
 import DoneForYou from '../components/ui/DoneForYou';
 import MissedCallCalculator from '../components/ui/MissedCallCalculator';
+import { article, breadcrumbs, graph } from '../data/schema';
 
 const title = 'What Does a Missed Call Cost a UK Tradesperson? | UK Data';
 const description = 'UK missed-call data, caller behaviour and a worked £24,000-a-year example, showing what unanswered calls cost a tradesperson and how to stop the leak.';
@@ -23,13 +24,12 @@ function Source({ href, children }) {
 }
 
 export default function MissedCallsStats() {
-    const schema = {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "What Does a Missed Call Cost a UK Tradesperson?",
-        "description": description,
-        "author": { "@type": "Organization", "name": "AI Voice Agents for Home Services" }
-    };
+    const path = '/missed-calls-costing-tradesmen-money';
+    const headline = 'What Does a Missed Call Cost a UK Tradesperson?';
+    const schema = graph(
+        breadcrumbs([headline, path]),
+        { ...article({ headline, description, path }), "citation": [BT_URL, FIX_RADIO_URL] }
+    );
 
     return (
         <>
@@ -37,7 +37,7 @@ export default function MissedCallsStats() {
                 title={title}
                 description={description}
                 schema={schema}
-                path="/missed-calls-costing-tradesmen-money"
+                path={path}
             />
 
             <SectionWrapper bg="soft" className="pt-12 md:pt-20 pb-16">

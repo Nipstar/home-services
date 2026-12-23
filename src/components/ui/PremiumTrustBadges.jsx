@@ -44,7 +44,7 @@ const PremiumTrustBadges = ({ className = '' }) => {
                     </svg>
                 </div>
                 <span className="relative z-10 text-xs md:text-sm font-bold bg-clip-text text-transparent bg-gradient-to-r from-[#D97706] to-[#b45309]">
-                    Certified Retell AI Partner
+                    Certified Retell Gold Partner
                 </span>
             </div>
         </div>

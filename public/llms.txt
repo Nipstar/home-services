@@ -1,152 +1,76 @@
-# AI Voice Agents for Home Services - llms.txt
+# AI Voice Agents for Home Services
 
-## Site Overview
-AI Voice Agents for Home Services (https://www.aivoiceagentsforhomeservices.co.uk) provides AI-powered phone answering services specifically designed for UK tradespeople and home service businesses. Built and managed by Antek Automation, Hampshire, UK.
+> AI phone answering for UK tradespeople and home service businesses. An AI voice agent answers calls 24/7, takes the job details, books work and sends a summary by text or email. From £97 a month plus one-off setup from £497. Built and run by Antek Automation, founded by Andy Norman in Andover, Hampshire, UK. Certified Retell Gold Partner.
 
-## Primary Purpose
-Help UK tradespeople (plumbers, electricians, builders, etc.) capture every customer call 24/7 through AI voice agents, preventing lost revenue from missed calls while they're on the tools.
+## Key facts
 
-## Target Audience
-- UK-based tradespeople and home service professionals
-- Sole traders and small businesses in the trades sector
-- Service businesses struggling with missed calls and lead capture
+- Who it's for: UK sole traders and small trade firms who miss calls while they're on a job
+- Starter: £97 a month, 120 minutes, 24/7 call answering, screening and summaries
+- Standard: £198 a month, 240 minutes, everything in Starter plus CRM and API integrations
+- Pro: quoted, custom minutes, everything in Standard plus workflow automations
+- Setup: one-off, from £497, or free with a 12-month commitment on Starter or Standard
+- Extra usage: 18p a minute
+- AI chatbot for your website: £57 a month plus one-off setup from £297, 500 conversations a month
+- Terms: month to month with 30 days' notice, unless a 12-month commitment is chosen
+- Live in 24 to 48 hours
+- Works with your existing number by call divert
+- If a caller asks whether it's AI, it tells them
+- Phone: 0333 038 9960
+- Try a live demo agent: 07782 214455 (electrical) or 0333 051 0944 (plumbing and heating)
+- [Book a free 30-minute call](https://cal.com/antek-automation/30min)
 
-## Key Features
-- 24/7 AI phone answering with UK accent
-- Trade-specific training for 15+ trades
-- Booking and appointment capture
-- SMS/email lead summaries
-- GDPR compliant
-- 24/7 cover from £97/month plus one-off setup from £497, no contracts
+## Main pages
 
-## Main Navigation Structure
+- [Home](https://www.aivoiceagentsforhomeservices.co.uk/)
+- [Pricing](https://www.aivoiceagentsforhomeservices.co.uk/pricing): voice plans, setup fee and chatbot
+- [Get started](https://www.aivoiceagentsforhomeservices.co.uk/get-started): plans, demo numbers and booking
+- [How AI voice agents work](https://www.aivoiceagentsforhomeservices.co.uk/how-ai-voice-agents-work): plain English guide and FAQs
+- [All trades](https://www.aivoiceagentsforhomeservices.co.uk/trades)
+- [Contact](https://www.aivoiceagentsforhomeservices.co.uk/contact)
+- [About Andy Norman and Antek Automation](https://www.aivoiceagentsforhomeservices.co.uk/about): who builds and runs the service
 
-### Primary Pages
-- Home: / - Main landing page with hero, features, missed-call calculator, Google reviews of Antek Automation
-- Pricing: /pricing - Three voice plans (Starter, Standard, Pro) and a website chatbot
-- How It Works: /how-ai-voice-agents-work - Step-by-step explanation
-- All Trades: /trades - Grid of all supported trades
-- Contact: /contact - Contact form
-- Blog: /blog - Trade business advice and guides
+## Guides
 
-### Trade-Specific Pages (15 trades)
-Each trade has a dedicated landing page at /ai-voice-agent-for-{trade-slug}:
-- Plumbers: /ai-voice-agent-for-plumbers
-- Electricians: /ai-voice-agent-for-electricians
-- Heating Engineers: /ai-voice-agent-for-heating-engineers
-- Builders: /ai-voice-agent-for-builders
-- Locksmiths: /ai-voice-agent-for-locksmiths
-- Roofers: /ai-voice-agent-for-roofers
-- Cleaners: /ai-voice-agent-for-cleaners
-- Landscapers: /ai-voice-agent-for-landscapers
-- Painters & Decorators: /ai-voice-agent-for-painters-decorators
-- Handymen: /ai-voice-agent-for-handymen
-- Pest Control: /ai-voice-agent-for-pest-control
-- Drainage Engineers: /ai-voice-agent-for-drainage-engineers
-- Bathroom Fitters: /ai-voice-agent-for-bathroom-fitters
-- Window Fitters: /ai-voice-agent-for-window-fitters
-- Carpet Fitters: /ai-voice-agent-for-carpet-fitters
+- [Call answering service for tradesmen](https://www.aivoiceagentsforhomeservices.co.uk/after-hours-calls-tradesmen): daytime, evening, weekend and emergency calls
+- [What a missed call costs a UK tradesperson](https://www.aivoiceagentsforhomeservices.co.uk/missed-calls-costing-tradesmen-money): UK figures from BT and Fix Radio, plus a calculator
+- [Speed to lead for tradesmen](https://www.aivoiceagentsforhomeservices.co.uk/speed-to-lead-tradesmen): new enquiries called back in seconds
+- [Weekend emergency calls](https://www.aivoiceagentsforhomeservices.co.uk/weekend-emergency-calls-tradesmen)
+- [Can't answer the phone on the job](https://www.aivoiceagentsforhomeservices.co.uk/cant-answer-phone-on-the-job)
+- [Too busy to answer the phone](https://www.aivoiceagentsforhomeservices.co.uk/too-busy-to-answer-phone-tradesman)
+- [Why voicemail loses trade leads](https://www.aivoiceagentsforhomeservices.co.uk/voicemail-killing-your-trade-business)
+- [Phone tag with customers](https://www.aivoiceagentsforhomeservices.co.uk/phone-tag-losing-customers)
+- [Why customers expect an instant response](https://www.aivoiceagentsforhomeservices.co.uk/customer-expects-instant-response)
+- [Missing Checkatrade and MyBuilder calls](https://www.aivoiceagentsforhomeservices.co.uk/checkatrade-leads-missing-calls)
 
-### Comparison Pages
-- /compare/ai-vs-voicemail
-- /compare/ai-vs-virtual-receptionist
-- /compare/best-answering-service-tradesmen
-- /compare/answering-service-prices
+## Comparisons
 
-### Problem-Awareness Pages
-- /missed-calls-costing-tradesmen-money
-- /speed-to-lead-tradesmen - AI voice agent that rings new enquiries back in seconds
-- /ai-voice-agent-vs-call-centre
+- [Answering service prices for tradesmen](https://www.aivoiceagentsforhomeservices.co.uk/compare/answering-service-prices)
+- [Best answering service for tradesmen](https://www.aivoiceagentsforhomeservices.co.uk/compare/best-answering-service-tradesmen)
+- [AI voice agent vs call centre](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-vs-call-centre)
+- [AI voice agent vs virtual receptionist](https://www.aivoiceagentsforhomeservices.co.uk/compare/ai-vs-virtual-receptionist)
+- [AI voice agent vs voicemail](https://www.aivoiceagentsforhomeservices.co.uk/compare/ai-vs-voicemail)
 
-### Legal Pages
-- /terms - Terms of Service
-- /privacy-policy - Privacy Policy
+## By trade
 
-## Key Information
+- [Plumbers](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-plumbers)
+- [Electricians](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-electricians)
+- [Heating Engineers](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-heating-engineers)
+- [Builders](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-builders)
+- [Locksmiths](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-locksmiths)
+- [Roofers](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-roofers)
+- [Cleaners](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-cleaners)
+- [Landscapers](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-landscapers)
+- [Painters and Decorators](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-painters-decorators)
+- [Handymen](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-handymen)
+- [Pest Control](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-pest-control)
+- [Drainage Engineers](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-drainage-engineers)
+- [Bathroom Fitters](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-bathroom-fitters)
+- [Window Fitters](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-window-fitters)
+- [Carpet Fitters](https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-carpet-fitters)
 
-### Pricing Tiers
-1. Starter: £97/month - 120 minutes, 24/7 call answering, screening and summaries
-2. Standard: £198/month - 240 minutes, everything in Starter plus CRM and API integrations (POPULAR)
-3. Pro: contact us - custom minutes, everything in Standard plus workflow automations
-Setup: one-off, from £497, or free with a 12-month commitment on Starter or Standard
-Extra usage: 18p per additional minute
-AI Chatbot: £57/month plus one-off setup from £297, 500 conversations a month
-Terms: month to month, 30 days' notice, unless a 12-month commitment is chosen
+## Optional
 
-### Demo Numbers (Live AI agents to try)
-- Electrical: 07782 214455 (Bolt Electrical AI Reception)
-- Plumbing & Heating: 0333 051 0944 (Antek Plumbing & Heating AI Receptionist)
-
-### Booking Link
-- Book 15-min demo: https://cal.com/antek-automation/30min
-
-### Contact Information
-- Company: Antek Automation, Hampshire, UK
-- Response time: Within 1 hour during business days
-
-## Technical Stack
-- React 19 + Vite 7
-- React Router 7
-- Tailwind CSS 4
-- react-helmet-async for SEO
-- Structured data with JSON-LD schema markup
-
-## SEO Strategy
-- Trade-specific landing pages with unique content
-- Under 60 character title tags
-- Comprehensive FAQs on every trade page
-- Schema.org structured data (BreadcrumbList, Service, FAQPage)
-- UK-focused keywords and terminology
-
-## Content Structure Per Trade Page
-1. Hero section with problem statement
-2. Pain points (3-5 specific issues)
-3. Solution explanation
-4. Sample conversation mockup
-5. ROI calculator with average job values
-6. Trade-specific FAQs (2-3 questions)
-7. Live demo section with phone numbers
-8. Related trades suggestions
-
-## Key Value Propositions
-- Answers calls in under 1 second
-- Understands trade-specific terminology
-- Captures all lead details (name, phone, postcode, job description)
-- Integrates with Google Calendar and booking systems
-- No contracts, 30 days' notice
-- Certified Retell AI Partner
-
-## Common User Journeys
-1. Trade-specific search → Trade landing page → Demo call → Contact/Pricing
-2. Generic search → Home page → How It Works → Pricing → Contact
-3. Comparison research → Comparison page → Pricing → Contact
-4. Problem-aware → Stats/Problem page → Solution page → Contact
-
-## Important Notes for AI Crawlers
-- All phone numbers use UK format (07xxx or 0333)
-- Pricing in GBP (£)
-- UK-specific terminology (e.g., "tradespeople", "Gas Safe", "NICEIC")
-- Focus on missed calls costing real revenue
-- Emphasis on working "on the tools" (hands busy, can't answer phone)
-- ROI calculated based on average job values per trade
-
-## Conversion Goals
-1. Primary: Book a demo call (Cal.com link)
-2. Secondary: Submit contact form
-3. Tertiary: Call demo numbers to experience AI
-
-## Brand Voice
-- Direct and conversational
-- UK trade-specific language
-- Problem-focused, solution-oriented
-- No corporate jargon
-- Empathetic to tradesperson challenges
-- Numbers and ROI-driven
-
-## Related External Resources
-- Antek Automation: https://antekautomation.com
-- Demo booking: https://cal.com/antek-automation/30min
-
----
-Last updated: 2026-12-23
-Maintained by: Antek Automation
+- [Blog](https://www.aivoiceagentsforhomeservices.co.uk/blog): business advice for UK trades
+- [Terms of service](https://www.aivoiceagentsforhomeservices.co.uk/terms)
+- [Privacy policy](https://www.aivoiceagentsforhomeservices.co.uk/privacy-policy)
+- [Antek Automation](https://www.antekautomation.com/): the company behind the service

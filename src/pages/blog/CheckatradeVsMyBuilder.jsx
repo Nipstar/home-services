@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import BlogTemplate from '../../components/layout/BlogTemplate';
 import { blogPosts } from '../../data/blog';
 
@@ -8,36 +9,36 @@ export default function CheckatradeVsMyBuilder() {
         <BlogTemplate post={post}>
             <p>If you're starting out as a tradesman in the UK, or looking to scale up your lead generation, you're inevitably going to look at the big three: Checkatrade, MyBuilder, and Rated People. But which one actually gives you the best return on your hard-earned marketing cash?</p>
 
-            <p>Let's do a completely honest breakdown. No fluff, just the reality of using these platforms in 2025.</p>
+            <p>Here's how the three differ and who each one suits. Prices depend on your trade and area and change often, so get a current quote from each before you commit.</p>
 
             <h2>1. Checkatrade: The Heavyweight</h2>
-            <p>Checkatrade isn't really a lead generation platform; it's a directory. Your profile ranks based on your reviews, your response times, and the package you pay for.</p>
+            <p>Checkatrade is a directory with a monthly membership. You pick your trade, the postcodes you want and how many leads you'd like over the year, and it <a href="https://join.checkatrade.com/" target="_blank" rel="noopener noreferrer">prices your plan on that</a>.</p>
             <ul>
-                <li><strong>Pros:</strong> Excellent brand recognition. Consumers trust the vetting process. The leads tend to be slightly higher quality and less focused purely on the cheapest price.</li>
-                <li><strong>Cons:</strong> Extremely expensive monthly fees. High competition in busy areas. They actively encourage customers to contact three tradesmen at once, turning every lead into a footrace.</li>
-                <li><strong>Verdict:</strong> Great for established businesses wanting to build a long-term brand, but punishing for new starters on a budget.</li>
+                <li><strong>Pros:</strong> A name most homeowners know. Customers can ring you directly, ask for a quote or book from your profile, and your reviews build up in one place.</li>
+                <li><strong>Cons:</strong> You pay every month whether the work comes in or not. In busy areas you're listed next to plenty of other firms, and customers can contact several of you.</li>
+                <li><strong>Verdict:</strong> Suits established firms that can carry a monthly cost. Harder going for new starters on a tight budget.</li>
             </ul>
 
-            <h2>2. MyBuilder: The Bidding War</h2>
-            <p>MyBuilder operates on a "pay per lead" model. Customers post jobs, and you pay a fee to express interest and get their contact details.</p>
+            <h2>2. MyBuilder: Pay as You Go</h2>
+            <p>MyBuilder is <a href="https://www.mybuilder.com/tradesperson/register" target="_blank" rel="noopener noreferrer">free to join</a>. Customers post jobs, you say you're interested, and you pay a fee when a customer shortlists you.</p>
             <ul>
-                <li><strong>Pros:</strong> No upfront monthly subscription. You only pay for the leads you want to chase. Great for filling gaps in your diary with small, specific jobs.</li>
-                <li><strong>Cons:</strong> The "race to the bottom" effect. Because jobs are put out to tender, customers are often looking for the absolute cheapest quote. You can spend £30 'shortlisting' a job, only for the customer to pick a bloke who undercuts you by 40%.</li>
-                <li><strong>Verdict:</strong> Good for quick cash jobs and diary-filling, terrible for high-margin, quality-first businesses.</li>
+                <li><strong>Pros:</strong> No monthly subscription. You choose which jobs to go for. Great for filling gaps in your diary with small, specific jobs.</li>
+                <li><strong>Cons:</strong> You're up against other firms on every job, and some customers will go with the cheapest quote. You pay to be shortlisted, not to win the work.</li>
+                <li><strong>Verdict:</strong> Good for filling the diary. Track what you spend per job won, not per lead.</li>
             </ul>
 
             <h2>3. Rated People: The Middle Ground</h2>
-            <p>Rated People is similar to MyBuilder but usually has a monthly subscription fee attached to discounted lead prices.</p>
+            <p>Rated People also works on posted jobs. Homeowners describe the work for free and get quotes back from local trades. Ask what you'd pay per lead and per month before you sign up.</p>
             <ul>
-                <li><strong>Pros:</strong> Good volume of leads in major cities. The App is generally well-designed for managing quotes.</li>
-                <li><strong>Cons:</strong> Many tradesmen report issues with "ghost leads" — customers who never answer the phone once you've paid for their details. The customer service for tradesmen is frequently criticized.</li>
-                <li><strong>Verdict:</strong> Approach with caution. Best used as a supplementary lead source rather than your main engine.</li>
+                <li><strong>Pros:</strong> Covers a wide range of trades, and homeowners pay nothing to post, which keeps jobs coming in.</li>
+                <li><strong>Cons:</strong> As with any paid lead, some customers won't pick up or won't go ahead. Find out what happens to your money when they don't.</li>
+                <li><strong>Verdict:</strong> Worth a trial alongside your other sources, rather than as your only one.</li>
             </ul>
 
             <h2>The Real Problem with All Three</h2>
-            <p>Regardless of which platform you choose, you are playing their game. You are renting your reputation. It is far better to build your own Google Business Profile and website, where you own the traffic.</p>
-            <p>More importantly, these platforms are entirely speed-dependent. If you don't instantly respond to a notification, the lead is gone. If you're on a ladder, you're losing money.</p>
-            <p>This is why top-earning sole traders pair directories with an AI Voice Agent. The instant a Checkatrade lead rings, the AI answers it, books the job, and secures the work while you carry on earning.</p>
+            <p>Regardless of which platform you choose, you are playing their game. The reviews and the traffic live on their site, not yours. It's worth building your own Google Business Profile and website, where you own the traffic.</p>
+            <p>More importantly, all three reward speed. When several firms get the same job, the one that replies first gets to talk first. If you're up a ladder, that isn't you, and you end up <Link to="/checkatrade-leads-missing-calls">paying for leads you miss</Link>.</p>
+            <p>An AI voice agent fills that gap. When a customer rings from a directory, it answers, takes the details and books the job while you carry on working. For online enquiries, look at <Link to="/speed-to-lead-tradesmen">calling new leads back in seconds</Link>.</p>
         </BlogTemplate>
     );
 }

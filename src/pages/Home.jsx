@@ -18,27 +18,17 @@ import { features } from '../data/features';
 import { reviews } from '../data/reviews';
 import { trades } from '../data/trades';
 import { stats } from '../data/stats';
+import { graph, organization, website } from '../data/schema';
 import { MoreTradesIcon } from '../components/svg/TradeIcons';
 import PremiumTrustBadges from '../components/ui/PremiumTrustBadges';
 
 export default function Home() {
-    const schema = {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "url": "https://www.aivoiceagentsforhomeservices.co.uk",
-        "name": "AI Voice Agents for Home Services",
-        "description": "AI phone answering for UK tradespeople. Answers calls 24/7, books jobs, captures leads while you're on the tools.",
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Hampshire",
-            "addressCountry": "UK"
-        }
-    };
+    const schema = graph(organization, website);
 
     return (
         <>
             <SEOHead
-                title="AI Voice Agents for Home Services | 24/7 Call Answering for UK Trades"
+                title="AI Voice Agents for Home Services | UK Call Answering"
                 description="AI voice agents for UK home service businesses answer calls 24/7, capture job details and help book work while you are on the tools."
                 schema={schema}
             />
@@ -240,7 +230,7 @@ export default function Home() {
                             No contracts. No tech knowledge needed. If you can answer a phone, you can use this.
                         </p>
                         <div className="flex justify-center mb-6">
-                            <Button href="https://cal.com/antek-automation/30min" variant="secondary-light" className="bg-white !text-primary hover:!bg-white/90 !border-transparent">Book a 15-Min Demo</Button>
+                            <Button href="https://cal.com/antek-automation/30min" variant="secondary-light" className="bg-white !text-primary hover:!bg-white/90 !border-transparent">Book a Demo</Button>
                         </div>
                         <p className="text-sm font-medium text-white/80 tracking-wide">
                             No card required for the demo &middot; No contracts &middot; 30 days' notice

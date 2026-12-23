@@ -1,15 +1,21 @@
 import { useEffect, useRef, useState } from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/layout/SEOHead';
 import SectionWrapper from '../components/ui/SectionWrapper';
 import OverlineTag from '../components/ui/OverlineTag';
 import Button from '../components/ui/Button';
 import TrustBar from '../components/ui/TrustBar';
+import { SITE_URL, breadcrumbs, graph, organization } from '../data/schema';
 
 const WEBHOOK = 'https://auto.juxtarank.com/webhook/antek-network-lead';
 const DOMAIN = 'aivoiceagentsforhomeservices.co.uk';
 // Public site key for the live domain; Cloudflare's always-pass test key everywhere else (previews, localhost).
 const SITE_KEY = '0x4AAAAAAF6ZtK4LBRTVuwVN';
 const TEST_KEY = '1x00000000000000000000AA';
+
+const schema = graph(
+    breadcrumbs(['Contact', '/contact']),
+    { "@type": "ContactPage", "name": "Contact AI Voice Agents for Home Services", "url": `${SITE_URL}/contact`, "mainEntity": organization }
+);
 
 export default function Contact() {
     const [status, setStatus] = useState('idle'); // idle, submitting, success, error
@@ -96,12 +102,12 @@ export default function Contact() {
 
     return (
         <>
-            <Helmet>
-                <html lang="en-GB" />
-                <title>Contact Us | AI Voice Agents for UK Trades</title>
-                <meta name="description" content="Get in touch to arrange a custom AI voice agent build for your UK trade business. Start catching every missed call today." />
-                <link rel="canonical" href="https://www.aivoiceagentsforhomeservices.co.uk/contact" />
-            </Helmet>
+            <SEOHead
+                title="Contact Us | AI Voice Agents for UK Trades"
+                description="Get in touch to arrange a custom AI voice agent build for your UK trade business. Start catching every missed call today."
+                path="/contact"
+                schema={schema}
+            />
 
             {/* Hero */}
             <SectionWrapper bg="soft" className="pt-10 md:pt-16 pb-12 md:pb-24 border-b border-border">

@@ -6,9 +6,13 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 // Routes to prerender (from sitemap.xml)
 const routes = [
+  '/404',
   '/',
   '/how-ai-voice-agents-work',
   '/pricing',
+  '/get-started',
+  '/about',
+  '/order-confirmed',
   '/ai-voice-agent-vs-call-centre',
   '/missed-calls-costing-tradesmen-money',
   '/trades',
@@ -106,6 +110,11 @@ async function prerender() {
           html = html.replace('</head>', `${metaTags}\n</head>`);
         }
 
+        // A page that sets its own robots rule replaces the default one
+        if (metaTags.includes('name="robots"')) {
+          html = html.replace('<meta name="robots" content="index, follow" />', '');
+        }
+
         // Insert link tags (canonical, etc.) before </head>
         if (linkTags) {
           html = html.replace('</head>', `${linkTags}\n</head>`);
@@ -121,6 +130,9 @@ async function prerender() {
       let outputPath;
       if (route === '/') {
         outputPath = path.join(distPath, 'index.html');
+      } else if (route === '/404') {
+        // Vercel serves this file, with a 404 status, for any URL that doesn't exist
+        outputPath = path.join(distPath, '404.html');
       } else {
         const routePath = route.startsWith('/') ? route.slice(1) : route;
         outputPath = path.join(distPath, routePath, 'index.html');

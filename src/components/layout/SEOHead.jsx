@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 const SITE_URL = 'https://www.aivoiceagentsforhomeservices.co.uk';
 const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png`;
 
-export default function SEOHead({ title, description, schema, path = '', ogType = 'website', ogImage }) {
+export default function SEOHead({ title, description, schema, path = '/', noindex = false, ogType = 'website', ogImage }) {
     const canonicalUrl = `${SITE_URL}${path}`;
     const imageUrl = ogImage || DEFAULT_OG_IMAGE;
 
@@ -12,8 +12,9 @@ export default function SEOHead({ title, description, schema, path = '', ogType 
             <html lang="en-GB" />
             <title>{title}</title>
             <meta name="description" content={description} />
-            <link rel="canonical" href={canonicalUrl} />
-            <link rel="alternate" hrefLang="en-gb" href={canonicalUrl} />
+            {noindex && <meta name="robots" content="noindex" />}
+            {!noindex && <link rel="canonical" href={canonicalUrl} />}
+            {!noindex && <link rel="alternate" hrefLang="en-gb" href={canonicalUrl} />}
 
             {/* Open Graph / Facebook */}
             <meta property="og:type" content={ogType} />

@@ -1,15 +1,14 @@
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../../components/layout/SEOHead';
 import SectionWrapper from '../../components/ui/SectionWrapper';
 
 export default function PrivacyPolicy() {
     return (
         <>
-            <Helmet>
-                <html lang="en-GB" />
-                <title>Privacy Policy | Antek Automation</title>
-                <meta name="description" content="Privacy Policy for AI Voice Agents for Home Services, powered by Antek Automation." />
-                <link rel="canonical" href="https://www.aivoiceagentsforhomeservices.co.uk/privacy-policy" />
-            </Helmet>
+            <SEOHead
+                title="Privacy Policy | Antek Automation"
+                description="Privacy Policy for AI Voice Agents for Home Services, powered by Antek Automation."
+                path="/privacy-policy"
+            />
 
             <SectionWrapper bg="white" className="pt-12 md:pt-20 pb-20 border-b border-border">
                 <div className="max-w-3xl mx-auto prose prose-slate">

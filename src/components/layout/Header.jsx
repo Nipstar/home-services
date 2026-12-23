@@ -72,6 +72,7 @@ export default function Header() {
                     <Link to="/how-ai-voice-agents-work" className="text-white/90 hover:text-white font-medium transition-colors">How It Works</Link>
                     <Link to="/pricing" className="text-white/90 hover:text-white font-medium transition-colors">Pricing</Link>
                     <Link to="/ai-voice-agent-vs-call-centre" className="text-white/90 hover:text-white font-medium transition-colors">Compare</Link>
+                    <Link to="/about" className="text-white/90 hover:text-white font-medium transition-colors">About</Link>
                 </nav>
 
                 {/* Desktop CTA */}
@@ -112,6 +113,7 @@ export default function Header() {
                         <Link to="/pricing" className="text-white/90">Pricing</Link>
                         <Link to="/ai-voice-agent-vs-call-centre" className="text-white/90">Compare</Link>
                         <Link to="/missed-calls-costing-tradesmen-money" className="text-white/90">Missed Calls Stats</Link>
+                        <Link to="/about" className="text-white/90">About</Link>
                     </nav>
                     <div className="mt-auto pt-8">
                         <Button href="/#demo" className="w-full">Try Our AI &rarr;</Button>

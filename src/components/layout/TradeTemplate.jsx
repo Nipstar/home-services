@@ -8,7 +8,7 @@ import TradeCard from '../ui/TradeCard';
 import MiniPricingCard from '../ui/MiniPricingCard';
 import RichText from '../ui/RichText';
 import DoneForYou from '../ui/DoneForYou';
-import { plans } from '../../data/pricing';
+import { breadcrumbs, service } from '../../data/schema';
 import { trades } from '../../data/trades';
 
 export default function TradeTemplate({ slug }) {
@@ -18,26 +18,12 @@ export default function TradeTemplate({ slug }) {
     const Icon = trade.icon;
     const otherTrades = Object.entries(trades).filter(([key]) => key !== slug).slice(0, 3);
 
+    const path = `/ai-voice-agent-for-${slug}`;
     const schema = {
         "@context": "https://schema.org",
         "@graph": [
-            {
-                "@type": "BreadcrumbList",
-                "itemListElement": [
-                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.aivoiceagentsforhomeservices.co.uk/" },
-                    { "@type": "ListItem", "position": 2, "name": "Trades", "item": "https://www.aivoiceagentsforhomeservices.co.uk/trades" },
-                    { "@type": "ListItem", "position": 3, "name": trade.name, "item": `https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-for-${slug}` }
-                ]
-            },
-            {
-                "@type": "Service",
-                "name": `AI Voice Agent for ${trade.name}`,
-                "provider": { "@type": "Organization", "name": "AI Voice Agents for Home Services" },
-                "offers": {
-                    "@type": "Offer",
-                    "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "GBP", "price": String(plans[0].price) }
-                }
-            },
+            breadcrumbs(['Trades', '/trades'], [trade.name, path]),
+            service({ name: `AI Voice Agent for ${trade.name}`, description: trade.description, path }),
             {
                 "@type": "FAQPage",
                 "mainEntity": trade.faqs.map(faq => ({
@@ -55,7 +41,7 @@ export default function TradeTemplate({ slug }) {
                 title={trade.title}
                 description={trade.description}
                 schema={schema}
-                path={`/ai-voice-agent-for-${slug}`}
+                path={path}
             />
 
             {/* Hero Section */}

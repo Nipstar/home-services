@@ -23,7 +23,7 @@ export default function AIvsVirtualReceptionist() {
                 { feature: "Call Transcription", ai: "Full SMS + Email transcript sent instantly", competitor1: "Usually a brief summary email" }
             ]}
             conclusionTitle="The Verdict for UK Trades"
-            conclusionText1="For most plumbers, electricians and builders, your own AI Voice Agent is the best fit. It gives you reliable, instant, 24/7 lead capture that understands your trade's specific emergencies, at a fraction of the cost."
+            conclusionText1="For most plumbers, electricians and builders, your own AI Voice Agent is the best fit. It gives you reliable, instant, 24/7 lead capture that understands your trade's specific emergencies, at a fraction of the cost. If you're looking at a bigger team instead, see [AI voice agent vs call centre](/ai-voice-agent-vs-call-centre)."
             conclusionText2="A Virtual Receptionist is still the best choice if you are running something like a high-end corporate law firm, where absolute bespoke human charm is required. No question."
             conclusionText3="The third option is done-for-you: you want the answering, booking and review chasing handled, without running an agent or managing a receptionist arrangement yourself."
         />

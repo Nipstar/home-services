@@ -3,24 +3,25 @@ import SectionWrapper from '../components/ui/SectionWrapper';
 import OverlineTag from '../components/ui/OverlineTag';
 import Button from '../components/ui/Button';
 import DoneForYou from '../components/ui/DoneForYou';
+import RichText from '../components/ui/RichText';
+import { article, breadcrumbs, graph } from '../data/schema';
 
 export default function Compare() {
-    const schema = {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.aivoiceagentsforhomeservices.co.uk/" },
-            { "@type": "ListItem", "position": 2, "name": "Compare", "item": "https://www.aivoiceagentsforhomeservices.co.uk/ai-voice-agent-vs-call-centre" }
-        ]
-    };
+    const title = 'AI Voice Agent vs Call Centre for Tradesmen | Compared';
+    const description = 'Comparing AI phone answering software against traditional call centres (like Moneypenny) and standard voicemail for UK trades businesses.';
+    const path = '/ai-voice-agent-vs-call-centre';
+    const schema = graph(
+        breadcrumbs(['AI Voice Agent vs Call Centre', path]),
+        article({ headline: 'AI Voice Agent vs Traditional Answering Service', description, path })
+    );
 
     return (
         <>
             <SEOHead
-                title="AI Voice Agent vs Call Centre for Tradesmen UK | Honest Comparison"
-                description="Comparing AI phone answering software against traditional call centres (like Moneypenny) and standard voicemail for UK trades businesses."
+                title={title}
+                description={description}
                 schema={schema}
-                path="/ai-voice-agent-vs-call-centre"
+                path={path}
             />
 
             <SectionWrapper bg="soft" className="pt-10 md:pt-16 pb-16">
@@ -100,9 +101,9 @@ export default function Compare() {
                 </div>
 
                 <div className="max-w-3xl mx-auto mt-16 p-8 bg-surface-soft border border-border rounded-2xl">
-                    <h3 className="font-display text-2xl text-dark mb-4">A Note on the Big Names</h3>
+                    <h2 className="font-display text-2xl text-dark mb-4">A Note on the Big Names</h2>
                     <p className="text-text leading-relaxed">
-                        For most tradespeople — especially sole traders — an AI voice agent is the better fit. It's trained specifically on your trade, so it knows a combi boiler from a megger, and it isn't limited to office hours.
+                        For most tradespeople — especially sole traders — an AI voice agent is the better fit. It's trained specifically on your trade, so it knows a combi boiler from a megger, and it isn't limited to office hours. <RichText text="If you're weighing up one person rather than a call centre, read [AI voice agent vs virtual receptionist](/compare/ai-vs-virtual-receptionist)." />
                     </p>
                     <p className="text-text leading-relaxed mt-4">
                         Brands like Moneypenny, AllDayPA, and Message Direct have been serving businesses well for years. They are genuinely great if you want a real human person answering the phone, and you run a law firm or estate agency. For a trade, they are pricey, often limited to office hours, and the operators simply don't have the technical knowledge to answer properly.

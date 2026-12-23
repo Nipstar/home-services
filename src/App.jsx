@@ -14,6 +14,7 @@ import MissedCallsStats from './pages/MissedCallsStats';
 import SpeedToLead from './pages/SpeedToLead';
 import NotFound from './pages/NotFound';
 import Contact from './pages/Contact';
+import About from './pages/About';
 import GetStarted from './pages/GetStarted';
 import OrderConfirmed from './pages/OrderConfirmed';
 
@@ -96,6 +97,7 @@ export function AppContent() {
               <Route path="/missed-calls-costing-tradesmen-money" element={<MissedCallsStats />} />
               <Route path="/speed-to-lead-tradesmen" element={<SpeedToLead />} />
               <Route path="/trades" element={<AllTrades />} />
+              <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
               <Route path="/terms" element={<TermsOfService />} />

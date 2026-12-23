@@ -3,7 +3,7 @@ import CompareTemplate from '../../components/layout/CompareTemplate';
 export default function AnsweringServicePrices() {
     return (
         <CompareTemplate
-            title="Answering Service Prices for Tradesmen | Hidden Costs Explained"
+            title="Answering Service Prices for Tradesmen | Hidden Costs"
             description="Compare UK answering service prices. Stop paying per-call or per-minute rates. See how they stack up against a fixed monthly AI plan for trades."
             canonicalUrl="/compare/answering-service-prices"
             overline="PRICING BREAKDOWN"
@@ -24,7 +24,7 @@ export default function AnsweringServicePrices() {
             ]}
             conclusionTitle="Why Per-Call Pricing Punishes Success"
             conclusionText1="With an AI Voice Agent, you pay a predictable, flat or easily managed software fee, from £97 a month. You aren't punished for having a successful marketing month, and 24/7 cover on every plan means it doubles as [after-hours call answering for tradesmen](/after-hours-calls-tradesmen)."
-            conclusionText2="Under a traditional per-call model, your bill skyrockets just when you're busiest. When you run a marketing campaign or hit the winter boiler rush, your phone rings constantly, and it often ends up at £200-£300 a month. The AI voice agent does have a bigger one-off setup fee, from £497, so if you only take a handful of calls a month, a per-call service can work out cheaper."
+            conclusionText2="Under a traditional per-call model, your bill skyrockets just when you're busiest. When you run a marketing campaign or hit the winter boiler rush, your phone rings constantly, and it often ends up at £200-£300 a month. The AI voice agent does have a bigger one-off setup fee, from £497, so if you only take a handful of calls a month, a per-call service can work out cheaper. Price isn't everything either, so here's how to pick the [best answering service for tradesmen](/compare/best-answering-service-tradesmen)."
             conclusionText3="CallsBooked is the done-for-you comparison: £395 a month with no setup fee. It costs more each month than running your own agent because the answering, booking and review chasing are handled for you."
         />
     );

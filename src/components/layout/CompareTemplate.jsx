@@ -4,6 +4,7 @@ import OverlineTag from '../ui/OverlineTag';
 import Button from '../ui/Button';
 import RichText from '../ui/RichText';
 import DoneForYou from '../ui/DoneForYou';
+import { article, breadcrumbs, graph } from '../../data/schema';
 
 export default function CompareTemplate({
     title,
@@ -19,12 +20,10 @@ export default function CompareTemplate({
     conclusionText2,
     conclusionText3
 }) {
-    const schema = {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": h1,
-        "description": description
-    };
+    const schema = graph(
+        breadcrumbs([h1, canonicalUrl]),
+        article({ headline: h1, description, path: canonicalUrl })
+    );
 
     return (
         <>
@@ -86,7 +85,7 @@ export default function CompareTemplate({
                 {/* Conclusion Box */}
                 {conclusionTitle && (
                     <div className="max-w-3xl mx-auto mt-16 p-8 bg-surface-soft border border-border rounded-2xl">
-                        <h3 className="font-display text-2xl text-dark mb-4">{conclusionTitle}</h3>
+                        <h2 className="font-display text-2xl text-dark mb-4">{conclusionTitle}</h2>
                         <p className="text-text leading-relaxed">
                             <RichText text={conclusionText1} />
                         </p>
@@ -108,9 +107,9 @@ export default function CompareTemplate({
 
             {/* CTA */}
             <SectionWrapper bg="gradient" className="text-center">
-                <h2 className="text-white font-display text-4xl mb-8">Ready up upgrade your answering service?</h2>
+                <h2 className="text-white font-display text-4xl mb-8">Ready to upgrade your answering service?</h2>
                 <div className="flex justify-center">
-                    <Button href="https://cal.com/antek-automation/30min" variant="secondary-light" className="bg-white !text-primary hover:!bg-white/90 !border-transparent">Book a 15-Min Demo</Button>
+                    <Button href="https://cal.com/antek-automation/30min" variant="secondary-light" className="bg-white !text-primary hover:!bg-white/90 !border-transparent">Book a Demo</Button>
                 </div>
             </SectionWrapper>
         </>

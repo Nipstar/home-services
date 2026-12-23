@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/layout/SEOHead';
 import FAQAccordion from '../components/ui/FAQAccordion';
 import PlanCards from '../components/pricing/PlanCards';
 import ChatbotCard from '../components/pricing/ChatbotCard';
@@ -24,12 +24,11 @@ export default function GetStarted() {
 
     return (
         <>
-            <Helmet>
-                <html lang="en-GB" />
-                <title>Get Your AI Voice Agent | From £97/mo | Live in 24-48 Hours</title>
-                <meta name="description" content="AI phone answering for tradespeople. Answers calls 24/7, sounds human, books jobs straight into your diary. No contracts. Choose your plan now." />
-                <link rel="canonical" href="https://www.aivoiceagentsforhomeservices.co.uk/get-started" />
-            </Helmet>
+            <SEOHead
+                title="Get Your AI Voice Agent | From £97/mo | Live in 24-48 Hours"
+                description="AI phone answering for tradespeople. Answers calls 24/7, sounds human, books jobs straight into your diary. No contracts. Choose your plan now."
+                path="/get-started"
+            />
 
             {/* ─── Minimal Header ─────────────────────────────── */}
             <div className="bg-white border-b border-border py-4 sticky top-0 z-50">

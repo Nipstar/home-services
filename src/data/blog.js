@@ -2,51 +2,61 @@ export const blogPosts = [
     {
         id: 'more-plumbing-leads',
         title: 'How to Get More Plumbing Leads in the UK Without Paying Checkatrade',
+        seoTitle: 'How to Get More Plumbing Leads in the UK',
         slug: 'how-to-get-more-plumbing-leads-uk',
-        excerpt: 'Stop paying £30 a lead just to lose it to a bloke who undercut you. Here are proven ways to generate organic plumbing leads that actually convert.',
-        date: '2025-01-20',
+        excerpt: 'Tired of paying for leads you then lose to someone cheaper? Three practical ways for UK plumbers to bring in their own work.',
+        date: '2026-02-21',
+        updated: '2026-12-23',
         readTime: '6 min read',
         category: 'Marketing',
-        author: 'Tom'
+        author: 'Andy Norman'
     },
     {
         id: 'google-business-profile',
         title: 'The Ultimate Google Business Profile Setup for Tradesmen',
+        seoTitle: 'Google Business Profile Setup for Tradesmen | UK Guide',
         slug: 'google-business-profile-setup-tradesmen',
-        excerpt: 'The single most important marketing asset you have is free. Learn how to rank your trade website at the top of Google Local Maps.',
-        date: '2025-01-25',
+        excerpt: 'The single most important marketing asset you have is free. Here is how to set up a Google Business Profile that brings in local work.',
+        date: '2026-02-21',
+        updated: '2026-12-23',
         readTime: '8 min read',
         category: 'SEO',
-        author: 'Tom'
+        author: 'Andy Norman'
     },
     {
         id: 'checkatrade-vs-mybuilder',
-        title: 'Checkatrade vs MyBuilder vs Rated People: Which is Best in 2025?',
+        title: 'Checkatrade vs MyBuilder vs Rated People: Which Is Best?',
+        seoTitle: 'Checkatrade vs MyBuilder vs Rated People: Which Is Best?',
         slug: 'checkatrade-vs-mybuilder-vs-rated-people',
         excerpt: 'An honest review of the big three lead generation platforms for UK tradesmen. Are they worth the money, or are they a race to the bottom?',
-        date: '2025-02-02',
+        date: '2026-02-21',
+        updated: '2026-12-23',
         readTime: '7 min read',
         category: 'Lead Gen',
-        author: 'Tom'
+        author: 'Andy Norman'
     },
     {
         id: 'busiest-months',
         title: 'When are the Busiest (and Quietest) Months for UK Trades?',
+        seoTitle: 'Busiest and Quietest Months for UK Trades',
         slug: 'busiest-months-uk-trades',
         excerpt: 'Plan your year effectively. We break down the seasonal trends for plumbers, electricians, heating engineers, and builders across the UK.',
-        date: '2025-02-10',
+        date: '2026-02-21',
+        updated: '2026-12-23',
         readTime: '5 min read',
         category: 'Business Planning',
-        author: 'Tom'
+        author: 'Andy Norman'
     },
     {
         id: 'grow-trade-business-no-staff',
         title: 'How to Grow a Trade Business When You Can\'t Afford to Hire Staff',
+        seoTitle: 'How to Grow a Trade Business Without Hiring Staff',
         slug: 'grow-trade-business-no-staff',
-        excerpt: 'Hiring staff is expensive and stressful. Learn how to use software, automation, and AI answering services to scale a one-man-band to a six-figure income.',
-        date: '2025-02-18',
+        excerpt: 'Hiring staff is expensive and stressful. Learn how to use software, automation, and AI answering to take on more work without taking on people.',
+        date: '2026-02-21',
+        updated: '2026-12-23',
         readTime: '9 min read',
         category: 'Automation',
-        author: 'Tom'
+        author: 'Andy Norman'
     }
 ];
