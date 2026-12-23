@@ -11,7 +11,7 @@ export const trades = {
         icon: PlumberIcon,
         tagLine: 'Stop losing emergency callouts to the bloke who answers first',
         title: 'AI Receptionist for Plumbers UK | Voice Agent That Answers 24/7',
-        description: 'An AI receptionist for UK plumbers that answers calls 24/7, captures job details and books appointments while you are on the tools. From £97/mo.',
+        description: 'An AI receptionist for UK plumbers that answers calls 24/7, captures job details and books appointments while you are on the tools.',
         h1: 'AI Voice Agent for Plumbers — Stop Losing Jobs to Missed Calls',
         opening: "You're under a sink, covered in who-knows-what, and your phone's going off for the third time in an hour. You can't answer — you're literally up to your elbows. By the time you ring back, they've already called two other plumbers and booked the one who picked up first. That emergency burst pipe job? Gone. The bathroom refit quote? Someone else's. All because you were busy doing actual plumbing.",
         painPoints: [
@@ -60,7 +60,7 @@ export const trades = {
         icon: ElectricianIcon,
         tagLine: "Your AI handles the calls while you're up a ladder with both hands full",
         title: 'AI Receptionist for Electricians | 24/7 Call Answering',
-        description: 'An AI receptionist and call answering service for UK electricians. Emergency callouts and quote requests answered 24/7, with job details captured. From £97/mo.',
+        description: 'An AI receptionist and call answering service for UK electricians. Emergency callouts and quote requests answered 24/7, with job details captured.',
         h1: 'AI Voice Agent for Electricians — Work Safe, Stop Missing Calls',
         opening: "You're halfway through a rewire, there's cables everywhere, your hands are full, and you're not about to stop what you're doing to fish your phone out. Or you're up a ladder fitting a consumer unit and it's genuinely not safe to answer. Your phone rings four times today while you're working — and four potential customers ring someone else instead. That Part P certification job? Gone to a sparky who answered his phone.",
         painPoints: [

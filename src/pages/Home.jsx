@@ -13,6 +13,7 @@ import TestimonialCard from '../components/ui/TestimonialCard';
 import DemoSection from '../components/ui/DemoSection';
 import RichText from '../components/ui/RichText';
 import DoneForYou from '../components/ui/DoneForYou';
+import MissedCallCalculator from '../components/ui/MissedCallCalculator';
 import { features } from '../data/features';
 import { trades } from '../data/trades';
 import { testimonials } from '../data/testimonials';
@@ -38,7 +39,7 @@ export default function Home() {
         <>
             <SEOHead
                 title="AI Voice Agents for Home Services | 24/7 Call Answering for UK Trades"
-                description="AI voice agents for UK home service businesses answer calls 24/7, capture job details and help book work while you are on the tools. Plans from £97/mo."
+                description="AI voice agents for UK home service businesses answer calls 24/7, capture job details and help book work while you are on the tools."
                 schema={schema}
             />
 
@@ -116,6 +117,11 @@ export default function Home() {
                     <StatCard {...stats.giveUpAfterThree} />
                     <StatCard {...stats.workedExample} />
                 </div>
+            </SectionWrapper>
+
+            {/* Missed-call calculator */}
+            <SectionWrapper bg="soft">
+                <MissedCallCalculator />
             </SectionWrapper>
 
             {/* The Solution — Features */}

@@ -6,6 +6,7 @@ import StatCard from '../components/ui/StatCard';
 import Button from '../components/ui/Button';
 import RichText from '../components/ui/RichText';
 import DoneForYou from '../components/ui/DoneForYou';
+import MissedCallCalculator from '../components/ui/MissedCallCalculator';
 
 const title = 'What Does a Missed Call Cost a UK Tradesperson? | UK Data';
 const description = 'UK missed-call data, caller behaviour and a worked £24,000-a-year example, showing what unanswered calls cost a tradesperson and how to stop the leak.';
@@ -102,7 +103,7 @@ export default function MissedCallsStats() {
                 <div className="max-w-3xl mx-auto text-lg text-text leading-relaxed">
                     <h2 className="font-display text-3xl font-bold text-dark mb-6">The £24,000 Annual Leak</h2>
                     <p className="mb-6">
-                        This is a worked example, not research. Here's the sum, so you can swap in your own numbers:
+                        This is a worked example, not research. Here's the sum, and you can put your own numbers in below:
                     </p>
                     <ul className="bg-white border border-border rounded-2xl p-8 space-y-3 mb-6">
                         <li>2 viable missed jobs a week × £250 average job value = <strong>£500 a week</strong></li>
@@ -111,6 +112,10 @@ export default function MissedCallsStats() {
                     <p>
                         It only counts calls that would have turned into paid work, not every call you miss. If you lose one job a week instead of two, it's £12,000. If your average job is worth more than £250, it climbs quickly.
                     </p>
+                </div>
+
+                <div className="mt-16">
+                    <MissedCallCalculator />
                 </div>
             </SectionWrapper>
 
