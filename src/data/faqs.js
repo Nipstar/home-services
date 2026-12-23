@@ -21,7 +21,7 @@ export const pricingFaqs = [
     { q: "Can I use my existing mobile number?", a: "Yes, you can easily divert your current mobile or landline to your custom AI agent number. Your customers never see a difference." },
     { q: "What happens if I go over my monthly minutes?", a: "It's just 15p per additional minute. We'll automatically bill you for the extra usage at the end of the month, so your phone never stops being answered." },
     { q: "Can I upgrade or downgrade my plan later?", a: "Yes, you can change your plan at any time from your dashboard. Upgrades take effect immediately; downgrades apply at the next billing cycle." },
-    { q: "Is there a setup fee?", a: "Normally £149, but we are currently waiving the setup fee for all new tradespeople this month. You only pay your flat monthly subscription." },
+    { q: "Is there a setup fee?", a: "No. You only pay your flat monthly subscription." },
     { q: "Is there a contract?", a: "No contract at all. Everything is on a 30-day rolling basis. Cancel anytime with a single click — no fees, no hassle." },
     { q: "Are there any hidden costs for the integrations?", a: "No. Connecting your AI agent to your existing calendar, CRM, or booking software is included in the Professional and Growth plans." }
 ];

@@ -72,7 +72,7 @@ export default function OrderSummary({ selectedPlan, selectedAddons, onScrollToF
             </button>
 
             <div className="mt-6 space-y-3">
-                <p className="text-xs text-text-light text-center">Setup: <strong className="text-dark">FREE</strong> (usually £149)</p>
+                <p className="text-xs text-text-light text-center">Setup: <strong className="text-dark">FREE</strong></p>
                 <div className="flex flex-col gap-2 pt-3 border-t border-border">
                     <div className="flex items-center gap-2 text-xs text-text-light">
                         <ShieldIcon className="w-4 h-4 shrink-0" />

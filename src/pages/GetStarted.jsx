@@ -288,8 +288,7 @@ export default function GetStarted() {
 
                             {/* Urgency bar */}
                             <div className="bg-white rounded-xl border border-primary/20 p-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-text">
-                                <span className="font-semibold text-primary">Free setup this month</span>
-                                <span className="text-text-light">(usually £149)</span>
+                                <span className="font-semibold text-primary">Free setup</span>
                                 <span className="hidden md:inline text-border">|</span>
                                 <span>Most tradespeople are live within 24 hours</span>
                             </div>
