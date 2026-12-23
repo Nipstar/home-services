@@ -13,7 +13,7 @@ export default function PhoneTag() {
                 "There is nothing more frustrating in business than 'phone tag'. It's the silent killer of productivity and lead conversion.",
                 "Here's how it normally goes: A potential customer rings you while you're working. You miss the call. Two hours later, you wipe your hands down, get back in the van, and ring the number back. It rings out, because the customer has gone back to their desk and can't answer personal calls.",
                 "So you leave a voicemail. They get out of work at 5:30pm and ring you back. But you're dealing with the kids' bath time, so you miss it.",
-                "By 9am the next morning, that customer has simply rung a different firm who answered on the first ring, and the job is gone. You've wasted time, headspace, and lost revenue, all because neither of you were free at the exact same moment."
+                "By 9am the next morning, that customer has simply rung a different firm who answered on the first ring, and the job is gone. You've wasted time, headspace, and lost revenue, all because neither of you were free at the exact same moment. One fix is to have [enquiries called back in seconds](/speed-to-lead-tradesmen)."
             ]}
             bulletPoints={[
                 "Every round of phone tag drops the chance of closing the sale by over 40%",

@@ -31,8 +31,8 @@ export default function FeatureComparison() {
                             <tr className="bg-surface-soft">
                                 <th className="text-left p-4 font-semibold text-dark min-w-[200px]">Feature</th>
                                 <th className="text-center p-4 font-semibold text-dark w-28">Starter</th>
-                                <th className="text-center p-4 font-semibold text-primary w-28">Professional</th>
-                                <th className="text-center p-4 font-semibold text-dark w-28">Growth</th>
+                                <th className="text-center p-4 font-semibold text-primary w-28">Standard</th>
+                                <th className="text-center p-4 font-semibold text-dark w-28">Pro</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -40,8 +40,8 @@ export default function FeatureComparison() {
                                 <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-surface-soft/30'}>
                                     <td className="p-4 text-text font-medium">{row.feature}</td>
                                     <td className="p-4 text-center"><CellValue value={row.starter} /></td>
-                                    <td className="p-4 text-center bg-primary/[0.03]"><CellValue value={row.professional} /></td>
-                                    <td className="p-4 text-center"><CellValue value={row.growth} /></td>
+                                    <td className="p-4 text-center bg-primary/[0.03]"><CellValue value={row.standard} /></td>
+                                    <td className="p-4 text-center"><CellValue value={row.pro} /></td>
                                 </tr>
                             ))}
                         </tbody>

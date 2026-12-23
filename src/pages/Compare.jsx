@@ -49,13 +49,13 @@ export default function Compare() {
                         <tbody className="text-[15px] divide-y divide-border">
                             <tr className="hover:bg-surface-soft transition-colors">
                                 <td className="py-5 px-4 font-semibold text-dark">Cost</td>
-                                <td className="py-5 px-4 text-primary font-bold">From £97/mo flat</td>
+                                <td className="py-5 px-4 text-primary font-bold">From £97/mo, plus setup from £497</td>
                                 <td className="py-5 px-4">£1-2/call (~£150+/mo)</td>
                                 <td className="py-5 px-4 line-through text-text-light">Free (but costly)</td>
                             </tr>
                             <tr className="hover:bg-surface-soft transition-colors">
                                 <td className="py-5 px-4 font-semibold text-dark">Available</td>
-                                <td className="py-5 px-4 font-medium"><span className="text-success mr-2">✓</span>24/7/365 from £157/mo</td>
+                                <td className="py-5 px-4 font-medium"><span className="text-success mr-2">✓</span>24/7/365</td>
                                 <td className="py-5 px-4 text-text">Business hours mostly</td>
                                 <td className="py-5 px-4 text-text">Always on, rarely answered</td>
                             </tr>

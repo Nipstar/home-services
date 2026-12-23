@@ -34,6 +34,7 @@ const routes = [
   '/voicemail-killing-your-trade-business',
   '/cant-answer-phone-on-the-job',
   '/too-busy-to-answer-phone-tradesman',
+  '/speed-to-lead-tradesmen',
   '/customer-expects-instant-response',
   '/weekend-emergency-calls-tradesmen',
   '/phone-tag-losing-customers',

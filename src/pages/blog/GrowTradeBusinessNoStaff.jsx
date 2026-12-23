@@ -28,7 +28,7 @@ export default function GrowTradeBusinessNoStaff() {
             <h2>4. The "Virtual" Receptionist (AI)</h2>
             <p>The single biggest bottleneck for a sole trader is the telephone. If you're working, you can't answer it. If you answer it, you aren't working.</p>
             <p>Hiring a human receptionist costs £25,000+ a year, plus National Insurance, pension, and holiday pay. An answering service costs £150+ a month and usually just takes a basic message.</p>
-            <p>An AI Voice Agent completely solves the staffing problem. For £157 a month, you employ a highly capable 'system' that handles your customers 24/7, books jobs, triages emergencies, and never calls in sick. It makes you look and operate like a massive firm, while retaining the freedom and margins of a one-man-band.</p>
+            <p>An AI Voice Agent completely solves the staffing problem. From £97 a month plus setup, you employ a highly capable 'system' that handles your customers 24/7, books jobs, triages emergencies, and never calls in sick. It makes you look and operate like a massive firm, while retaining the freedom and margins of a one-man-band.</p>
         </BlogTemplate>
     );
 }

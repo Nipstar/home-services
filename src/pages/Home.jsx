@@ -59,7 +59,7 @@ export default function Home() {
                             <Button href="#demo" variant="secondary">Hear Our AI In Action</Button>
                         </div>
                         <p className="text-sm text-text-light font-medium mb-8">
-                            From £97/month &middot; 24/7 cover from £157/month &middot; No contracts &middot; Live in 24 hours
+                            From £97/month plus setup from £497 &middot; 24/7 cover &middot; No contracts &middot; Live in 24 to 48 hours
                         </p>
 
                         <div className="mt-8 pt-6 border-t border-gray-100">
@@ -132,7 +132,7 @@ export default function Home() {
                         Meet Your New AI Team Member (Who Never Pulls a Sickie)
                     </h2>
                     <p className="text-lg text-text">
-                        No tech knowledge needed. No contracts. Up and running in a day.
+                        No tech knowledge needed. No contracts. Up and running in 24 to 48 hours.
                     </p>
                 </div>
 
@@ -197,7 +197,7 @@ export default function Home() {
                 </div>
 
                 <div className="text-center">
-                    <Button href="/pricing" variant="primary">Get Started — Less Than a Meal Deal a Day</Button>
+                    <Button href="/pricing" variant="primary">See Plans From £97/mo</Button>
                 </div>
             </SectionWrapper>
 
@@ -237,13 +237,13 @@ export default function Home() {
                             Ready to Stop Losing Jobs to Missed Calls?
                         </h2>
                         <p className="text-white/80 text-lg md:text-xl mb-10 leading-relaxed max-w-2xl mx-auto">
-                            No card required. No contracts. No tech knowledge needed. If you can answer a phone, you can set this up.
+                            No contracts. No tech knowledge needed. If you can answer a phone, you can use this.
                         </p>
                         <div className="flex justify-center mb-6">
                             <Button href="https://cal.com/antek-automation/30min" variant="secondary-light" className="bg-white !text-primary hover:!bg-white/90 !border-transparent">Book a 15-Min Demo</Button>
                         </div>
                         <p className="text-sm font-medium text-white/80 tracking-wide">
-                            No card required &middot; No contracts &middot; Cancel anytime
+                            No card required for the demo &middot; No contracts &middot; 30 days' notice
                         </p>
                     </div>
                 </div>

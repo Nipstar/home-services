@@ -70,7 +70,7 @@ export default function TradeTemplate({ slug }) {
                             <RichText text={trade.opening} />
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4">
-                            <Button href="/pricing" variant="primary">Plans For Less Than a Meal Deal a Day</Button>
+                            <Button href="/pricing" variant="primary">See Plans From £97/mo</Button>
                         </div>
                     </div>
                     <div className="lg:pl-8 flex justify-center lg:justify-end">
@@ -156,7 +156,7 @@ export default function TradeTemplate({ slug }) {
             {/* Mini Pricing Card */}
             <SectionWrapper bg="soft">
                 <div className="max-w-3xl mx-auto">
-                    <MiniPricingCard tradeSlug={slug} />
+                    <MiniPricingCard />
                 </div>
             </SectionWrapper>
 

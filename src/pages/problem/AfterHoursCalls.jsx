@@ -219,12 +219,12 @@ export default function AfterHoursCalls() {
                         Ready to Stop Losing Jobs to Missed Calls?
                     </h2>
                     <p className="text-xl text-white/80 mb-10">
-                        From £97 a month, or £157 with 24/7 cover. No contracts. If it doesn't pay for itself, walk away.
+                        From £97 a month, plus one-off setup from £497. 24/7 cover on every plan. No contracts, just 30 days' notice.
                     </p>
                     <div className="flex justify-center">
                         <Button href="https://cal.com/antek-automation/30min" variant="secondary-light" className="bg-white !text-primary hover:!bg-white/90 !border-transparent">Book a 15-Min Demo</Button>
                     </div>
-                    <p className="text-white/80 text-sm mt-6">No credit card required. Cancel anytime.</p>
+                    <p className="text-white/80 text-sm mt-6">No credit card required for the demo.</p>
                 </div>
             </SectionWrapper>
         </>

@@ -99,7 +99,7 @@ export function SetupAIStepIcon({ className = 'w-20 h-20' }) {
 
 export function GoLiveStepIcon({ className = 'w-20 h-20' }) {
     return (
-        <svg className={className} viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Go live in 24 hours">
+        <svg className={className} viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Go live in 24 to 48 hours">
             {/* Lightning bolt */}
             <path d="M42 12L28 42h12L26 68l28-34H40z" stroke="#6C3CE1" strokeWidth="2.5" fill="#6C3CE1" opacity="0.1" strokeLinejoin="round"/>
             {/* 24h badge */}

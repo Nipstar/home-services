@@ -32,9 +32,9 @@ export const features = [
         description: "Cold callers, spam, tyre-kickers asking for free advice — your AI handles them so you don't have to. Only genuine leads get flagged to you."
     },
     {
-        heading: 'Costs Less Than a Round of Drinks',
+        heading: 'A Flat Monthly Price',
         iconBgClass: 'bg-[#F0FDFA]',
         icon: CoinIcon,
-        description: "From £97 a month, or £157 with 24/7 cover. No contracts, no setup fees, cancel anytime. One extra job a month and it's paid for itself ten times over."
+        description: "From £97 a month with 24/7 cover, plus a one-off setup fee from £497. No contracts, just 30 days' notice. One extra job a month can cover the monthly fee."
     }
 ];

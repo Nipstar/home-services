@@ -1,131 +1,15 @@
-import { useState, useEffect, useCallback } from 'react';
-import { useSearchParams } from 'react-router-dom';
 import SEOHead from '../components/layout/SEOHead';
 import SectionWrapper from '../components/ui/SectionWrapper';
 import FAQAccordion from '../components/ui/FAQAccordion';
 import OverlineTag from '../components/ui/OverlineTag';
 import { CallsBookedLink } from '../components/ui/DoneForYou';
-import PlanSelector from '../components/pricing/PlanSelector';
+import PlanCards from '../components/pricing/PlanCards';
 import FeatureComparison from '../components/pricing/FeatureComparison';
-import AddonSelector from '../components/pricing/AddonSelector';
-import OrderSummary, { MobileOrderBar } from '../components/pricing/OrderSummary';
-import OrderForm from '../components/pricing/OrderForm';
-import PaymentButtons from '../components/pricing/PaymentButtons';
+import ChatbotCard from '../components/pricing/ChatbotCard';
 import { pricingFaqs } from '../data/faqs';
-import { plans, getStripeLineItems, paypalPlanIds, calculateTotal } from '../data/pricing';
-import { getUtmParams, captureUtmParams } from '../utils/tracking';
+import { plans } from '../data/pricing';
 
 export default function Pricing() {
-    const [searchParams] = useSearchParams();
-    const initialTrade = searchParams.get('trade') || '';
-    const wasCancelled = searchParams.get('cancelled') === 'true';
-
-    const [selectedPlan, setSelectedPlan] = useState('professional');
-    const [selectedAddons, setSelectedAddons] = useState({
-        extraMinutes: false,
-        chatbotTier: null,
-    });
-    const [formError, setFormError] = useState('');
-
-    useEffect(() => {
-        captureUtmParams();
-    }, []);
-
-    const scrollToForm = () => {
-        const el = document.getElementById('order-form');
-        if (el) {
-            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            setTimeout(() => {
-                const firstInput = el.querySelector('input, select');
-                firstInput?.focus();
-            }, 600);
-        }
-    };
-
-    const handleFormSubmit = useCallback(async (formData) => {
-        setFormError('');
-        const utm = getUtmParams();
-
-        if (formData.paymentMethod === 'stripe') {
-            try {
-                const CHECKOUT_ENDPOINT = import.meta.env.VITE_CHECKOUT_ENDPOINT || '/api/create-checkout-session';
-                const lineItems = getStripeLineItems(selectedPlan, selectedAddons);
-                const plan = plans.find(p => p.id === selectedPlan);
-
-                const total = calculateTotal(selectedPlan, selectedAddons);
-                const response = await fetch(CHECKOUT_ENDPOINT, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        planPriceId: plan?.stripePriceId,
-                        addonPriceIds: lineItems.slice(1).map(i => i.price),
-                        customerName: formData.name,
-                        customerEmail: formData.email,
-                        businessName: formData.businessName,
-                        trade: formData.trade,
-                        phone: formData.phone,
-                        postcode: formData.postcode,
-                        callsPerDay: formData.callsPerDay,
-                        notes: formData.notes,
-                        website: formData.website,
-                        planName: plan?.name,
-                        totalAmount: total,
-                        addonDetails: { extraMinutes: selectedAddons.extraMinutes, chatbotTier: selectedAddons.chatbotTier },
-                        utm,
-                    }),
-                });
-
-                const data = await response.json();
-                if (data.url) {
-                    window.location.href = data.url;
-                } else {
-                    setFormError('Something went wrong creating your checkout session. Please try again or contact us.');
-                }
-            } catch {
-                setFormError('Unable to connect to payment service. Please try again or contact us on 0333 038 9960.');
-            }
-        } else if (formData.paymentMethod === 'paypal') {
-            const planId = paypalPlanIds[selectedPlan];
-            if (!planId) {
-                setFormError('PayPal is not yet configured for this plan. Please use card payment or contact us.');
-                return;
-            }
-            try {
-                const ppPlan = plans.find(p => p.id === selectedPlan);
-                const ppTotal = calculateTotal(selectedPlan, selectedAddons);
-                const response = await fetch('/api/create-paypal-subscription', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        planId,
-                        totalAmount: ppTotal,
-                        customerName: formData.name,
-                        customerEmail: formData.email,
-                        businessName: formData.businessName,
-                        trade: formData.trade,
-                        phone: formData.phone,
-                        postcode: formData.postcode,
-                        website: formData.website,
-                        callsPerDay: formData.callsPerDay,
-                        notes: formData.notes,
-                        planName: ppPlan?.name,
-                        addonDetails: { extraMinutes: selectedAddons.extraMinutes, chatbotTier: selectedAddons.chatbotTier },
-                        utm,
-                    }),
-                });
-
-                const data = await response.json();
-                if (data.url) {
-                    window.location.href = data.url;
-                } else {
-                    setFormError('Something went wrong creating your PayPal subscription. Please try again or contact us.');
-                }
-            } catch {
-                setFormError('Unable to connect to PayPal. Please try again or contact us on 0333 038 9960.');
-            }
-        }
-    }, [selectedPlan, selectedAddons]);
-
     const schema = {
         "@context": "https://schema.org",
         "@graph": [
@@ -141,7 +25,7 @@ export default function Pricing() {
                 "name": "AI Voice Agent for Tradespeople",
                 "description": "24/7 AI phone answering for UK tradespeople",
                 "brand": { "@type": "Brand", "name": "AI Voice Agents for Home Services" },
-                "offers": plans.map(plan => ({
+                "offers": plans.filter(plan => plan.price).map(plan => ({
                     "@type": "Offer",
                     "name": plan.name,
                     "price": plan.price.toString(),
@@ -165,21 +49,10 @@ export default function Pricing() {
         <>
             <SEOHead
                 title="AI Voice Agent Plans for Tradespeople | From £97/mo | No Contracts"
-                description="Choose your AI phone answering plan. Answers every call, books jobs, texts you the details. Built for UK plumbers, electricians, builders. Live in 24 hours."
+                description="Choose your AI phone answering plan. Answers every call, books jobs, texts you the details. Built for UK plumbers, electricians, builders. Live in 24 to 48 hours."
                 schema={schema}
                 path="/pricing"
             />
-
-            {/* Cancelled payment message */}
-            {wasCancelled && (
-                <div className="bg-primary/5 border-b border-primary/20">
-                    <div className="max-w-7xl mx-auto px-5 md:px-8 py-4 text-center">
-                        <p className="text-dark font-medium">
-                            No worries — your plan selection is still here. Pick up where you left off whenever you're ready.
-                        </p>
-                    </div>
-                </div>
-            )}
 
             {/* Header */}
             <SectionWrapper bg="soft" className="pt-10 md:pt-16 pb-12">
@@ -189,105 +62,43 @@ export default function Pricing() {
                         Simple Pricing. No Contracts. No Surprises.
                     </h1>
                     <p className="text-lg md:text-xl text-text leading-relaxed">
-                        We're tradespeople at heart — we hate hidden fees as much as you do. Here's exactly what it costs, no small print, no 'call us for a quote' rubbish.
+                        We're tradespeople at heart — we hate hidden fees as much as you do. Here's the monthly price, the minutes you get and what setup starts at.
                     </p>
                 </div>
             </SectionWrapper>
 
             {/* Main pricing content */}
-            <SectionWrapper bg="white" className="bg-surface-soft">
-                <div className="max-w-7xl mx-auto">
-                    <div className="lg:grid lg:grid-cols-[1fr_320px] lg:gap-10">
-                        {/* Main column */}
-                        <div className="space-y-12">
-                            {/* Step 1: Plan Cards */}
-                            <div>
-                                <h2 className="font-display text-2xl md:text-3xl text-dark mb-6">1. Choose Your Plan</h2>
-                                <PlanSelector selectedPlan={selectedPlan} onSelectPlan={setSelectedPlan} />
+            <SectionWrapper bg="soft">
+                <div className="max-w-6xl mx-auto space-y-12">
+                    <div>
+                        <h2 className="font-display text-2xl md:text-3xl text-dark mb-10">AI Voice Agent Plans</h2>
+                        <PlanCards />
 
-                                <p className="text-center text-text mt-6">
-                                    Prefer it done for you? <CallsBookedLink /> answers missed calls, books jobs and chases reviews for £395 a month, with no setup fee.
-                                </p>
+                        <p className="text-center text-text mt-8">
+                            Prefer it done for you? <CallsBookedLink /> answers missed calls, books jobs and chases reviews for £395 a month, with no setup fee.
+                        </p>
+                    </div>
 
-                                <div className="text-center mt-8">
-                                    <h4 className="font-semibold text-dark text-lg mb-2">What's a minute?</h4>
-                                    <p className="text-text text-sm max-w-xl mx-auto">
-                                        A minute of actual conversation. 15-second spam calls barely dent your allowance. 100 minutes is roughly 50-80 typical calls per month.
-                                    </p>
-                                </div>
-                            </div>
-
-                            {/* Feature Comparison */}
-                            <FeatureComparison />
-
-                            {/* Step 2: Add-ons */}
-                            <div>
-                                <h2 className="font-display text-2xl md:text-3xl text-dark mb-6">2. Customise Your Agent</h2>
-                                <AddonSelector
-                                    selectedAddons={selectedAddons}
-                                    onToggleExtraMinutes={() => setSelectedAddons(prev => ({
-                                        ...prev,
-                                        extraMinutes: !prev.extraMinutes,
-                                    }))}
-                                    onSelectChatbotTier={(tierId) => setSelectedAddons(prev => ({
-                                        ...prev,
-                                        chatbotTier: tierId,
-                                    }))}
-                                />
-                            </div>
-
-                            {/* Urgency bar */}
-                            <div className="bg-gradient-to-r from-primary/5 to-primary-light/5 rounded-2xl p-6 border border-primary/10 text-center">
-                                <p className="font-semibold text-dark mb-1">Free setup</p>
-                                <p className="text-sm text-text">Average setup time: 24 hours.</p>
-                            </div>
-
-                            {/* Step 3: Order Form */}
-                            <div>
-                                <h2 className="font-display text-2xl md:text-3xl text-dark mb-2">3. Your Details</h2>
-                                <p className="text-text mb-6">Fill in your details below and choose how to pay. We'll ring you within 2 hours to get your AI agent configured.</p>
-
-                                <div className="bg-white rounded-2xl border border-border shadow-card p-6 md:p-8">
-                                    <OrderForm
-                                        selectedPlan={selectedPlan}
-                                        selectedAddons={selectedAddons}
-                                        initialTrade={initialTrade}
-                                        onSubmit={handleFormSubmit}
-                                    />
-
-                                    {formError && (
-                                        <div className="mt-4 p-4 bg-red-50 text-red-600 rounded-lg text-sm font-medium border border-red-100">
-                                            {formError}
-                                        </div>
-                                    )}
-
-                                    {/* Payment Buttons */}
-                                    <div className="mt-8">
-                                        <PaymentButtons
-                                            selectedPlan={selectedPlan}
-                                            selectedAddons={selectedAddons}
-                                            disabled={!selectedPlan}
-                                            onPay={(method) => {
-                                                // Dispatch a custom event that OrderForm listens for
-                                                const event = new CustomEvent('pricing-pay', { detail: { method } });
-                                                document.dispatchEvent(event);
-                                            }}
-                                        />
-                                    </div>
-                                </div>
-                            </div>
+                    <div className="grid md:grid-cols-2 gap-8 text-center">
+                        <div>
+                            <h3 className="font-semibold text-dark text-lg mb-2">What's a minute?</h3>
+                            <p className="text-text text-sm max-w-xl mx-auto">
+                                A minute of actual conversation. 15-second spam calls barely dent your allowance. 120 minutes is roughly 60-95 typical calls per month.
+                            </p>
                         </div>
-
-                        {/* Sticky sidebar (desktop only) */}
-                        <div className="hidden lg:block">
-                            <div className="sticky top-24">
-                                <OrderSummary
-                                    selectedPlan={selectedPlan}
-                                    selectedAddons={selectedAddons}
-                                    onScrollToForm={scrollToForm}
-                                />
-                            </div>
+                        <div>
+                            <h3 className="font-semibold text-dark text-lg mb-2">What does setup cover?</h3>
+                            <p className="text-text text-sm max-w-xl mx-auto">
+                                We train the agent on your website, set how it answers for your services and screening questions, and get your number forwarded. It takes 24 to 48 hours. Commit to 12 months on Starter or Standard and it's free.
+                            </p>
                         </div>
+                    </div>
+
+                    <FeatureComparison />
+
+                    <div>
+                        <h2 className="font-display text-2xl md:text-3xl text-dark mb-6">Add a Chatbot to Your Website</h2>
+                        <ChatbotCard />
                     </div>
                 </div>
             </SectionWrapper>
@@ -296,12 +107,12 @@ export default function Pricing() {
             <SectionWrapper bg="white">
                 <div className="bg-gradient-to-br from-[#1A1A2E] to-[#2D2D3D] rounded-3xl p-8 md:p-12 text-white border border-white/10 shadow-2xl max-w-5xl mx-auto relative overflow-hidden">
                     <div className="absolute top-0 right-0 p-8 opacity-10 font-display text-9xl">£</div>
-                    <h2 className="font-display text-3xl md:text-4xl mb-8 relative z-10">Do the maths. It pays for itself.</h2>
+                    <h2 className="font-display text-3xl md:text-4xl mb-8 relative z-10">Do the maths.</h2>
 
                     <div className="grid md:grid-cols-2 gap-x-12 gap-y-6 relative z-10">
                         <div className="flex justify-between items-center border-b border-white/10 pb-4">
                             <span className="text-white/80">AI Voice Agent</span>
-                            <span className="font-bold text-success text-xl">£97 - £217 /mo</span>
+                            <span className="font-bold text-success text-xl">£97 - £198 /mo</span>
                         </div>
                         <div className="flex justify-between items-center border-b border-white/10 pb-4">
                             <span className="text-white/80">Traditional answering service</span>
@@ -320,6 +131,7 @@ export default function Pricing() {
                             <span className="font-bold text-coral text-2xl">£150 - £5,000+</span>
                         </div>
                     </div>
+                    <p className="text-white/80 text-sm mt-6 relative z-10">AI voice agent setup is a one-off fee from £497 on top of the monthly price, or free with a 12-month commitment.</p>
                 </div>
             </SectionWrapper>
 
@@ -336,12 +148,6 @@ export default function Pricing() {
                 </div>
             </section>
 
-            {/* Mobile order bar (replaces default MobileCTA on this page) */}
-            <MobileOrderBar
-                selectedPlan={selectedPlan}
-                selectedAddons={selectedAddons}
-                onScrollToForm={scrollToForm}
-            />
         </>
     );
 }

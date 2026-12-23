@@ -8,8 +8,8 @@ import { trackMicroConversion } from '../../utils/tracking';
 const WORKING_WEEKS = 48;
 const DEFAULTS = { calls: 5, jobValue: 250, winRate: 40 };
 
-// Missed calls include evenings and weekends, so compare against the cheapest 24/7 plan.
-const plan = plans.find(p => p.availability.startsWith('24/7'));
+// Every plan covers 24/7, so compare against the cheapest.
+const plan = plans[0];
 
 const pounds = n => `£${Math.round(n).toLocaleString('en-GB')}`;
 const count = (n, noun) => `${n.toLocaleString('en-GB')} ${noun}${n === 1 ? '' : 's'}`;
@@ -80,10 +80,10 @@ export default function MissedCallCalculator() {
                         {count(callsYear, 'missed call')} over {WORKING_WEEKS} working weeks × {winRate}% = {count(jobsYear, 'job')} × {pounds(jobValue)} = {pounds(lossYear)} a year.
                     </p>
                     <p className="leading-relaxed mb-8">
-                        An AI voice agent with 24/7 cover is {pounds(plan.price)} a month.{' '}
+                        An AI voice agent with 24/7 cover starts at {pounds(plan.price)} a month, plus one-off setup {plan.setup}.{' '}
                         {lossMonth <= plan.price
                             ? "On these numbers you'd be losing less than it costs, so it may not be worth it on recovered work alone."
-                            : `At ${pounds(jobValue)} a job, ${count(jobsToCover, 'saved job')} a month ${jobsToCover === 1 ? 'covers' : 'cover'} it.`}
+                            : `At ${pounds(jobValue)} a job, ${count(jobsToCover, 'saved job')} a month ${jobsToCover === 1 ? 'covers' : 'cover'} the monthly fee.`}
                     </p>
                     <div className="mt-auto">
                         <Button href="/pricing" variant="secondary-light" className="w-full bg-white !text-primary hover:!bg-white/90 !border-transparent">See Plans &amp; Pricing</Button>

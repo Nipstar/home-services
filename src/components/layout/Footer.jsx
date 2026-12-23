@@ -77,6 +77,7 @@ export default function Footer() {
                         <Link to="/after-hours-calls-tradesmen" className="hover:text-white transition-colors">After Hours Calls</Link>
                         <Link to="/cant-answer-phone-on-the-job" className="hover:text-white transition-colors">Can't Answer On Job</Link>
                         <Link to="/too-busy-to-answer-phone-tradesman" className="hover:text-white transition-colors">Too Busy To Answer</Link>
+                        <Link to="/speed-to-lead-tradesmen" className="hover:text-white transition-colors">Speed to Lead</Link>
                         <Link to="/customer-expects-instant-response" className="hover:text-white transition-colors">Instant Response Expectations</Link>
                         <Link to="/weekend-emergency-calls-tradesmen" className="hover:text-white transition-colors">Weekend Emergencies</Link>
                         <Link to="/checkatrade-leads-missing-calls" className="hover:text-white transition-colors">Checkatrade Leads</Link>

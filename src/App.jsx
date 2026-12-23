@@ -11,6 +11,7 @@ import HowItWorks from './pages/HowItWorks';
 import Pricing from './pages/Pricing';
 import Compare from './pages/Compare';
 import MissedCallsStats from './pages/MissedCallsStats';
+import SpeedToLead from './pages/SpeedToLead';
 import NotFound from './pages/NotFound';
 import Contact from './pages/Contact';
 import GetStarted from './pages/GetStarted';
@@ -93,6 +94,7 @@ export function AppContent() {
               <Route path="/pricing" element={<Pricing />} />
               <Route path="/ai-voice-agent-vs-call-centre" element={<Compare />} />
               <Route path="/missed-calls-costing-tradesmen-money" element={<MissedCallsStats />} />
+              <Route path="/speed-to-lead-tradesmen" element={<SpeedToLead />} />
               <Route path="/trades" element={<AllTrades />} />
               <Route path="/contact" element={<Contact />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />

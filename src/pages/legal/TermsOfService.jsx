@@ -33,8 +33,9 @@ export default function TermsOfService() {
                     <h2>3. Subscription and Payments</h2>
                     <ul>
                         <li>Our service is provided on a rolling monthly subscription basis as detailed on our Pricing page.</li>
-                        <li>There are strictly <strong>no lock-in contracts</strong> and <strong>no hidden setup fees</strong>.</li>
-                        <li>You may cancel your subscription at any time. Cancellations take effect at the end of the current paid billing cycle. No partial refunds are issued for mid-month cancellations.</li>
+                        <li>Monthly plans have <strong>no lock-in contract</strong>. A <strong>one-off setup fee</strong> applies, as shown on our Pricing page and confirmed before work starts.</li>
+                        <li>If you choose a 12-month commitment, the setup fee is waived. If you end that commitment early, the waived setup fee becomes payable.</li>
+                        <li>You may cancel your subscription at any time by giving 30 days' notice, subject to any 12-month commitment you have chosen. No partial refunds are issued for mid-month cancellations.</li>
                         <li>"Fair use" limits apply to our unlimited tiers to prevent abuse, robocall routing, or system exhaustion. We reserve the right to throttle or terminate accounts actively seeking to abuse these limits.</li>
                     </ul>
 

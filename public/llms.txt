@@ -17,13 +17,13 @@ Help UK tradespeople (plumbers, electricians, builders, etc.) capture every cust
 - Booking and appointment capture
 - SMS/email lead summaries
 - GDPR compliant
-- From £97/month (business hours) or £157/month (24/7), no contracts
+- 24/7 cover from £97/month plus one-off setup from £497, no contracts
 
 ## Main Navigation Structure
 
 ### Primary Pages
 - Home: / - Main landing page with hero, features, missed-call calculator, Google reviews of Antek Automation
-- Pricing: /pricing - Three pricing tiers (Starter, Professional, Growth)
+- Pricing: /pricing - Three voice plans (Starter, Standard, Pro) and a website chatbot
 - How It Works: /how-ai-voice-agents-work - Step-by-step explanation
 - All Trades: /trades - Grid of all supported trades
 - Contact: /contact - Contact form
@@ -55,6 +55,7 @@ Each trade has a dedicated landing page at /ai-voice-agent-for-{trade-slug}:
 
 ### Problem-Awareness Pages
 - /missed-calls-costing-tradesmen-money
+- /speed-to-lead-tradesmen - AI voice agent that rings new enquiries back in seconds
 - /ai-voice-agent-vs-call-centre
 
 ### Legal Pages
@@ -64,10 +65,13 @@ Each trade has a dedicated landing page at /ai-voice-agent-for-{trade-slug}:
 ## Key Information
 
 ### Pricing Tiers
-1. Starter: £97/month - Up to 100 conversation minutes, business hours
-2. Professional: £157/month - Up to 200 conversation minutes, 24/7 availability (MOST POPULAR)
-3. Growth: £217/month - Up to 360 conversation minutes, 24/7 availability, priority support, advanced integrations
-Extra usage: 15p per additional minute
+1. Starter: £97/month - 120 minutes, 24/7 call answering, screening and summaries
+2. Standard: £198/month - 240 minutes, everything in Starter plus CRM and API integrations (POPULAR)
+3. Pro: contact us - custom minutes, everything in Standard plus workflow automations
+Setup: one-off, from £497, or free with a 12-month commitment on Starter or Standard
+Extra usage: 18p per additional minute
+AI Chatbot: £57/month plus one-off setup from £297, 500 conversations a month
+Terms: month to month, 30 days' notice, unless a 12-month commitment is chosen
 
 ### Demo Numbers (Live AI agents to try)
 - Electrical: 07782 214455 (Bolt Electrical AI Reception)
@@ -109,7 +113,7 @@ Extra usage: 15p per additional minute
 - Understands trade-specific terminology
 - Captures all lead details (name, phone, postcode, job description)
 - Integrates with Google Calendar and booking systems
-- No setup fees, cancel anytime
+- No contracts, 30 days' notice
 - Certified Retell AI Partner
 
 ## Common User Journeys

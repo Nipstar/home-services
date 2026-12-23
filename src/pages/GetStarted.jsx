@@ -1,16 +1,10 @@
-import { useState, useEffect, useCallback } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import FAQAccordion from '../components/ui/FAQAccordion';
-import PlanSelector from '../components/pricing/PlanSelector';
-import AddonSelector from '../components/pricing/AddonSelector';
-import OrderSummary from '../components/pricing/OrderSummary';
-import OrderForm from '../components/pricing/OrderForm';
-import PaymentButtons from '../components/pricing/PaymentButtons';
+import PlanCards from '../components/pricing/PlanCards';
+import ChatbotCard from '../components/pricing/ChatbotCard';
 import ConversationMockup from '../components/hero/ConversationMockup';
-import { plans, getStripeLineItems, calculateTotal } from '../data/pricing';
 import { howItWorksFaqs, landingExtraFaqs } from '../data/faqs';
-import { getUtmParams, captureUtmParams } from '../utils/tracking';
 import logoUrl from '../assets/logo.svg';
 import {
     AnswersEveryCallIcon, SoundsHumanIcon, BooksJobsIcon,
@@ -22,163 +16,19 @@ import DemoSection from '../components/ui/DemoSection';
 
 const allFaqs = [...howItWorksFaqs.slice(0, 6), ...landingExtraFaqs];
 
-// ─── Progress Indicator ────────────────────────────────
-function ProgressBar({ currentStep }) {
-    const steps = [
-        { num: 1, label: 'Choose Plan' },
-        { num: 2, label: 'Your Details' },
-        { num: 3, label: 'Payment' },
-    ];
-    return (
-        <div className="flex items-center justify-center gap-2 md:gap-0 max-w-md mx-auto mb-10">
-            {steps.map((step, i) => {
-                const isCompleted = step.num < currentStep;
-                const isCurrent = step.num === currentStep;
-                return (
-                    <div key={step.num} className="flex items-center flex-1">
-                        <div className="flex flex-col items-center flex-1">
-                            <div className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold transition-colors ${isCompleted ? 'bg-primary text-white' :
-                                isCurrent ? 'bg-primary text-white ring-4 ring-primary/20' :
-                                    'bg-surface-soft text-text-light border border-border'
-                                }`}>
-                                {isCompleted ? '✓' : step.num}
-                            </div>
-                            <span className={`text-xs mt-1.5 font-medium ${isCurrent ? 'text-primary' : 'text-text-light'}`}>
-                                {step.label}
-                            </span>
-                        </div>
-                        {i < steps.length - 1 && (
-                            <div className={`h-0.5 w-full mt-[-18px] mx-1 ${isCompleted ? 'bg-primary' : 'bg-border'}`} />
-                        )}
-                    </div>
-                );
-            })}
-        </div>
-    );
-}
-
 export default function GetStarted() {
-    const [searchParams] = useSearchParams();
-    const initialTrade = searchParams.get('trade') || '';
-
-    const [selectedPlan, setSelectedPlan] = useState('professional');
-    const [selectedAddons, setSelectedAddons] = useState({
-        extraMinutes: false,
-        chatbotTier: null,
-    });
-    const [formError, setFormError] = useState('');
-    const [currentStep, setCurrentStep] = useState(1);
-
-    useEffect(() => {
-        captureUtmParams();
-    }, []);
-
-    // Track which step is in view
-    useEffect(() => {
-        const observer = new IntersectionObserver(
-            (entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        const step = Number(entry.target.dataset.step);
-                        if (step) setCurrentStep(step);
-                    }
-                });
-            },
-            { threshold: 0.3 }
-        );
-
-        const targets = document.querySelectorAll('[data-step]');
-        targets.forEach((el) => observer.observe(el));
-        return () => observer.disconnect();
-    }, []);
-
-    const scrollToForm = () => {
-        const el = document.getElementById('order-form');
-        if (el) {
-            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            setTimeout(() => {
-                el.querySelector('input, select')?.focus();
-            }, 600);
-        }
-    };
-
     const scrollToPlans = () => {
         const el = document.getElementById('plans');
         if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
 
-    const handleFormSubmit = useCallback(async (formData) => {
-        setFormError('');
-        const utm = getUtmParams();
-
-        if (formData.paymentMethod === 'stripe') {
-            try {
-                const CHECKOUT_ENDPOINT = import.meta.env.VITE_CHECKOUT_ENDPOINT || '/api/create-checkout-session';
-                const lineItems = getStripeLineItems(selectedPlan, selectedAddons);
-                const plan = plans.find(p => p.id === selectedPlan);
-
-                const total = calculateTotal(selectedPlan, selectedAddons);
-                const response = await fetch(CHECKOUT_ENDPOINT, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        planPriceId: plan?.stripePriceId,
-                        addonPriceIds: lineItems.slice(1).map(i => i.price),
-                        customerName: formData.name,
-                        customerEmail: formData.email,
-                        businessName: formData.businessName,
-                        trade: formData.trade,
-                        phone: formData.phone,
-                        postcode: formData.postcode,
-                        callsPerDay: formData.callsPerDay,
-                        notes: formData.notes,
-                        website: formData.website,
-                        planName: plan?.name,
-                        totalAmount: total,
-                        addonDetails: { extraMinutes: selectedAddons.extraMinutes, chatbotTier: selectedAddons.chatbotTier },
-                        utm,
-                    }),
-                });
-
-                const data = await response.json();
-                if (data.url) {
-                    window.gtagSendEvent ? window.gtagSendEvent(data.url) : (window.location.href = data.url);
-                } else {
-                    setFormError('Something went wrong. Please try again or contact us.');
-                }
-            } catch {
-                setFormError('Unable to connect to payment service. Please contact us on 0333 038 9960.');
-            }
-        }
-    }, [selectedPlan, selectedAddons]);
-
-    const total = calculateTotal(selectedPlan, selectedAddons);
-
     return (
         <>
             <Helmet>
                 <html lang="en-GB" />
-                <title>Get Your AI Voice Agent | From £97/mo | Live in 24 Hours</title>
+                <title>Get Your AI Voice Agent | From £97/mo | Live in 24-48 Hours</title>
                 <meta name="description" content="AI phone answering for tradespeople. Answers calls 24/7, sounds human, books jobs straight into your diary. No contracts. Choose your plan now." />
                 <link rel="canonical" href="https://www.aivoiceagentsforhomeservices.co.uk/get-started" />
-                <script>{`
-                    function gtagSendEvent(url) {
-                        var callback = function () {
-                            if (typeof url === 'string') {
-                                window.location = url;
-                            }
-                        };
-                        if (window.gtag) {
-                            gtag('event', 'purchase', {
-                                'event_callback': callback,
-                                'event_timeout': 2000
-                            });
-                        } else {
-                            callback();
-                        }
-                        return false;
-                    }
-                `}</script>
             </Helmet>
 
             {/* ─── Minimal Header ─────────────────────────────── */}
@@ -214,7 +64,7 @@ export default function GetStarted() {
                                 See Plans & Pricing &darr;
                             </button>
                             <p className="text-sm text-text-light font-medium mb-8">
-                                From £97/month &middot; 24/7 cover from £157/month &middot; No contracts &middot; Live in 24 hours
+                                From £97/month plus setup from £497 &middot; 24/7 cover &middot; No contracts &middot; Live in 24 to 48 hours
                             </p>
 
                             <div className="mt-8 pt-6 border-t border-gray-100">
@@ -273,79 +123,16 @@ export default function GetStarted() {
             </section>
 
             {/* ─── Plan Selection + Order Form ────────────────── */}
-            <section className="bg-surface-soft py-20 md:py-28" id="plans" data-step="1">
+            <section className="bg-surface-soft py-20 md:py-28" id="plans">
                 <div className="max-w-7xl mx-auto px-5 md:px-8">
-                    <ProgressBar currentStep={currentStep} />
-
                     <div className="text-center mb-12">
                         <h2 className="font-display text-3xl md:text-4xl text-dark mb-4">Choose Your Plan</h2>
-                        <p className="text-text max-w-lg mx-auto">No setup fees. No contracts. Cancel anytime.</p>
+                        <p className="text-text max-w-lg mx-auto">Monthly plans with no contract, plus a one-off setup fee. Setup is free if you commit to 12 months. Pick one and book a call to get started.</p>
                     </div>
 
-                    <div className="lg:grid lg:grid-cols-[1fr_320px] lg:gap-10">
-                        <div className="space-y-12">
-                            <PlanSelector selectedPlan={selectedPlan} onSelectPlan={setSelectedPlan} />
-
-                            {/* Urgency bar */}
-                            <div className="bg-white rounded-xl border border-primary/20 p-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-text">
-                                <span className="font-semibold text-primary">Free setup</span>
-                                <span className="hidden md:inline text-border">|</span>
-                                <span>Most tradespeople are live within 24 hours</span>
-                            </div>
-
-                            <AddonSelector
-                                selectedAddons={selectedAddons}
-                                onToggleExtraMinutes={() => setSelectedAddons(prev => ({
-                                    ...prev,
-                                    extraMinutes: !prev.extraMinutes,
-                                }))}
-                                onSelectChatbotTier={(tierId) => setSelectedAddons(prev => ({
-                                    ...prev,
-                                    chatbotTier: tierId,
-                                }))}
-                            />
-
-                            {/* Order Form */}
-                            <div className="bg-white rounded-2xl border border-border shadow-card p-6 md:p-8" data-step="2">
-                                <h3 className="font-display text-2xl text-dark mb-2">Almost There — Tell Us About Your Business</h3>
-                                <p className="text-sm text-text-light mb-6">We'll use these details to set up your AI voice agent.</p>
-                                <OrderForm
-                                    selectedPlan={selectedPlan}
-                                    selectedAddons={selectedAddons}
-                                    initialTrade={initialTrade}
-                                    onSubmit={handleFormSubmit}
-                                />
-
-                                {formError && (
-                                    <div className="mt-4 p-4 bg-red-50 text-red-600 rounded-lg text-sm font-medium border border-red-100">
-                                        {formError}
-                                    </div>
-                                )}
-
-                                <div className="mt-8" data-step="3">
-                                    <PaymentButtons
-                                        selectedPlan={selectedPlan}
-                                        selectedAddons={selectedAddons}
-                                        disabled={!selectedPlan}
-                                        onPay={(method) => {
-                                            const event = new CustomEvent('pricing-pay', { detail: { method } });
-                                            document.dispatchEvent(event);
-                                        }}
-                                    />
-                                </div>
-                            </div>
-                        </div>
-
-                        {/* Sticky sidebar */}
-                        <div className="hidden lg:block">
-                            <div className="sticky top-24">
-                                <OrderSummary
-                                    selectedPlan={selectedPlan}
-                                    selectedAddons={selectedAddons}
-                                    onScrollToForm={scrollToForm}
-                                />
-                            </div>
-                        </div>
+                    <div className="max-w-6xl mx-auto space-y-12">
+                        <PlanCards />
+                        <ChatbotCard />
                     </div>
                 </div>
             </section>
@@ -364,18 +151,18 @@ export default function GetStarted() {
                                 num: 1,
                                 Icon: ChoosePlanStepIcon,
                                 title: 'Choose Your Plan',
-                                text: 'Pick the plan that fits your workload. No contracts, cancel anytime.',
+                                text: 'Pick the plan that fits your workload. No contract, just 30 days\' notice.',
                             },
                             {
                                 num: 2,
                                 Icon: SetupAIStepIcon,
                                 title: 'We Set Up Your AI',
-                                text: 'We train your agent on your trade, services, and area. Takes about a day.',
+                                text: 'We train your agent on your trade, services, and area. Takes one to two days.',
                             },
                             {
                                 num: 3,
                                 Icon: GoLiveStepIcon,
-                                title: 'Go Live in 24 Hours',
+                                title: 'Go Live in 24 to 48 Hours',
                                 text: 'Your AI answers every call. You get the details. You win more jobs.',
                             },
                         ].map((step) => (
