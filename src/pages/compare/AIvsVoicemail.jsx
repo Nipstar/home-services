@@ -22,8 +22,8 @@ export default function AIvsVoicemail() {
                 { feature: "Professional Image", ai: "Sounds like a large, organised firm", competitor1: "Sounds like a one-man band who is busy" }
             ]}
             conclusionTitle="The True Cost of 'Free' Voicemail"
-            conclusionText1="Yes, standard voicemail is free with your phone contract. But if an emergency callout is worth £150, and 8 out of 10 people hang up on your voicemail, you are losing £1,200 for every 10 calls you miss."
-            conclusionText2="An AI Voice Agent answers the phone, understands the problem, reassures the customer, and secures the lead. It stops them dialing the next plumber on Google."
+            conclusionText1="An AI Voice Agent answers the phone, understands the problem, reassures the customer, and secures the lead. It stops them dialing the next plumber on Google."
+            conclusionText2="Standard voicemail is free with your phone contract. But if an emergency callout is worth £150, and 8 out of 10 people hang up on your voicemail, you are losing £1,200 for every 10 calls you miss."
         />
     );
 }

@@ -6,6 +6,8 @@ import FAQAccordion from '../ui/FAQAccordion';
 import ConversationMockup from '../hero/ConversationMockup';
 import TradeCard from '../ui/TradeCard';
 import MiniPricingCard from '../ui/MiniPricingCard';
+import RichText from '../ui/RichText';
+import DoneForYou from '../ui/DoneForYou';
 import { trades } from '../../data/trades';
 
 export default function TradeTemplate({ slug }) {
@@ -64,7 +66,7 @@ export default function TradeTemplate({ slug }) {
                             {trade.h1}
                         </h1>
                         <p className="text-text text-lg mb-8 leading-relaxed">
-                            {trade.opening}
+                            <RichText text={trade.opening} />
                         </p>
                         <div className="flex flex-col sm:flex-row gap-4">
                             <Button href="/pricing" variant="primary">Plans For Less Than a Meal Deal a Day</Button>
@@ -94,6 +96,11 @@ export default function TradeTemplate({ slug }) {
                             ))}
                         </ul>
                     </div>
+                    {trade.missedCallsNote && (
+                        <p className="text-lg text-text leading-relaxed mt-10">
+                            <RichText text={trade.missedCallsNote} />
+                        </p>
+                    )}
                 </div>
             </SectionWrapper>
 
@@ -136,6 +143,11 @@ export default function TradeTemplate({ slug }) {
                     <p className="text-white/80 leading-relaxed max-w-3xl mx-auto mb-10 text-lg">
                         {trade.roiDescription}
                     </p>
+                    {trade.roiNote && (
+                        <p className="text-white/80 leading-relaxed max-w-3xl mx-auto mb-10 text-lg">
+                            <RichText text={trade.roiNote} linkClassName="text-white font-semibold underline underline-offset-2 hover:text-white/80 transition-colors" />
+                        </p>
+                    )}
                     <Button href="/pricing" variant="secondary-light" className="bg-white !text-dark hover:!bg-white/90">View Plans From £97/mo</Button>
                 </div>
             </SectionWrapper>
@@ -160,6 +172,13 @@ export default function TradeTemplate({ slug }) {
                     </div>
                 </div>
             </SectionWrapper>
+
+            {/* Done-for-you alternative */}
+            {trade.showDoneForYou && (
+                <SectionWrapper bg="white" className="!pt-0">
+                    <DoneForYou showDemoLine />
+                </SectionWrapper>
+            )}
 
             {/* Live Demo */}
             <SectionWrapper bg="accent" id="demo">

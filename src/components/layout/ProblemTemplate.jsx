@@ -4,6 +4,7 @@ import OverlineTag from '../ui/OverlineTag';
 import Button from '../ui/Button';
 import MissedCallsStack from '../hero/MissedCallsStack';
 import TrustBar from '../ui/TrustBar';
+import RichText from '../ui/RichText';
 
 export default function ProblemTemplate({
     title,
@@ -56,7 +57,7 @@ export default function ProblemTemplate({
                     <div className="prose prose-lg prose-indigo max-w-none">
                         {paragraphs.map((para, index) => (
                             <p key={index} className="text-text leading-relaxed mb-6 font-body">
-                                {para}
+                                <RichText text={para} />
                             </p>
                         ))}
 

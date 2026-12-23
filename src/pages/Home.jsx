@@ -11,6 +11,8 @@ import StatCard from '../components/ui/StatCard';
 import StepCard from '../components/ui/StepCard';
 import TestimonialCard from '../components/ui/TestimonialCard';
 import DemoSection from '../components/ui/DemoSection';
+import RichText from '../components/ui/RichText';
+import DoneForYou from '../components/ui/DoneForYou';
 import { features } from '../data/features';
 import { trades } from '../data/trades';
 import { testimonials } from '../data/testimonials';
@@ -35,8 +37,8 @@ export default function Home() {
     return (
         <>
             <SEOHead
-                title="AI Voice Agents for Home Services UK | Never Miss a Job Again"
-                description="AI phone answering for UK tradespeople. Answers calls 24/7, books jobs, captures leads while you're on the tools. From £97/mo. Try free."
+                title="AI Voice Agents for Home Services | 24/7 Call Answering for UK Trades"
+                description="AI voice agents for UK home service businesses answer calls 24/7, capture job details and help book work while you are on the tools. Plans from £97/mo."
                 schema={schema}
             />
 
@@ -93,10 +95,10 @@ export default function Home() {
                                 By the time you ring back at 6pm with a cuppa in hand, <strong>they've already booked another plumber.</strong> Sound familiar? Every missed call is money walking out the door.
                             </p>
                             <p>
-                                Here's the thing — 34% of tradespeople have admitted losing actual work from not picking up. And <strong>80% of callers won't try you again</strong> if you don't answer first time round.
+                                Here's the thing — <strong>34% of tradespeople believe they've lost work</strong> because they couldn't answer the phone. We've pulled the <RichText text="[missed call statistics for tradesmen](/missed-calls-costing-tradesmen-money)" /> together, with sources.
                             </p>
                             <p>
-                                The mad thing is — most tradesmen know this but think 'that's just how it is.' It doesn't have to be.
+                                The mad thing is — most tradesmen know this but think 'that's just how it is.' It doesn't have to be. A <RichText text="[call answering service for tradesmen](/after-hours-calls-tradesmen)" /> picks up when you can't, day or night.
                             </p>
                         </div>
                         <blockquote className="mt-8 border-l-4 border-primary pl-5 py-2 text-lg italic text-dark font-medium leading-relaxed bg-surface-accent/30 rounded-r-lg">
@@ -109,10 +111,10 @@ export default function Home() {
             {/* Stats Bar */}
             <SectionWrapper bg="gradient" className="text-white relative z-10 py-16 md:py-20 shadow-xl shadow-primary/20">
                 <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
-                    <StatCard value={stats[1].value} label="of inbound calls to home service businesses go completely unanswered" />
-                    <StatCard value={stats[2].value} label="of callers won't leave a voicemail — they'll ring the next bloke on Google" />
-                    <StatCard value={stats[0].value} label="lost every year by the average UK tradesperson from missed calls alone" />
-                    <StatCard value={stats[6].value} label="more likely to book if you respond within 5 minutes" />
+                    <StatCard {...stats.struggleToAnswer} />
+                    <StatCard {...stats.missValuableCalls} />
+                    <StatCard {...stats.giveUpAfterThree} />
+                    <StatCard {...stats.workedExample} />
                 </div>
             </SectionWrapper>
 
@@ -135,6 +137,11 @@ export default function Home() {
                 </div>
             </SectionWrapper>
 
+            {/* Done-for-you alternative */}
+            <SectionWrapper bg="white" className="!pt-0">
+                <DoneForYou showDemoLine />
+            </SectionWrapper>
+
             {/* Built for Your Trade */}
             <SectionWrapper bg="soft">
                 <div className="text-center max-w-3xl mx-auto mb-16">
@@ -151,13 +158,13 @@ export default function Home() {
                     {['plumbers', 'electricians', 'heating-engineers', 'builders', 'locksmiths'].map(slug => {
                         const trade = trades[slug];
                         return (
-                            <TradeCard key={slug} trade={trade.name} tagLine={trade.tagLine} accent={trade.accent} icon={trade.icon} link={`/ai-voice-agent-for-${slug}`} />
+                            <TradeCard key={slug} trade={trade.linkHeading || trade.name} tagLine={trade.tagLine} accent={trade.accent} icon={trade.icon} link={`/ai-voice-agent-for-${slug}`} />
                         );
                     })}
 
                     <TradeCard
-                        trade="More Trades Coming"
-                        tagLine="Roofers, cleaners, landscapers, painters, and more coming soon"
+                        trade="See All Trades"
+                        tagLine="Roofers, cleaners, landscapers, painters, and more"
                         accent="#6C3CE1"
                         icon={MoreTradesIcon}
                         link="/trades"

@@ -4,6 +4,7 @@ import SEOHead from '../components/layout/SEOHead';
 import SectionWrapper from '../components/ui/SectionWrapper';
 import FAQAccordion from '../components/ui/FAQAccordion';
 import OverlineTag from '../components/ui/OverlineTag';
+import { CallsBookedLink } from '../components/ui/DoneForYou';
 import PlanSelector from '../components/pricing/PlanSelector';
 import FeatureComparison from '../components/pricing/FeatureComparison';
 import AddonSelector from '../components/pricing/AddonSelector';
@@ -203,6 +204,10 @@ export default function Pricing() {
                             <div>
                                 <h2 className="font-display text-2xl md:text-3xl text-dark mb-6">1. Choose Your Plan</h2>
                                 <PlanSelector selectedPlan={selectedPlan} onSelectPlan={setSelectedPlan} />
+
+                                <p className="text-center text-text mt-6">
+                                    Prefer it done for you? <CallsBookedLink /> answers missed calls, books jobs and chases reviews for £395 a month, with no setup fee.
+                                </p>
 
                                 <div className="text-center mt-8">
                                     <h4 className="font-semibold text-dark text-lg mb-2">What's a minute?</h4>

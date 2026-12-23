@@ -2,6 +2,7 @@ import SEOHead from '../components/layout/SEOHead';
 import SectionWrapper from '../components/ui/SectionWrapper';
 import OverlineTag from '../components/ui/OverlineTag';
 import Button from '../components/ui/Button';
+import DoneForYou from '../components/ui/DoneForYou';
 
 export default function Compare() {
     const schema = {
@@ -101,12 +102,14 @@ export default function Compare() {
                 <div className="max-w-3xl mx-auto mt-16 p-8 bg-surface-soft border border-border rounded-2xl">
                     <h3 className="font-display text-2xl text-dark mb-4">A Note on the Big Names</h3>
                     <p className="text-text leading-relaxed">
-                        Brands like Moneypenny, AllDayPA, and Message Direct have been serving businesses well for years. They are genuinely great if you want a real human person answering the phone, and you run a law firm or estate agency.
+                        For most tradespeople — especially sole traders — an AI voice agent is the better fit. It's trained specifically on your trade, so it knows a combi boiler from a megger, and it isn't limited to office hours.
                     </p>
                     <p className="text-text leading-relaxed mt-4">
-                        But for most tradespeople — especially sole traders — they are pricey, often limited to office hours, and the operators simply don't have the technical knowledge to answer properly. They don't know a combi boiler from a megger. Our AI is trained specifically on your trade.
+                        Brands like Moneypenny, AllDayPA, and Message Direct have been serving businesses well for years. They are genuinely great if you want a real human person answering the phone, and you run a law firm or estate agency. For a trade, they are pricey, often limited to office hours, and the operators simply don't have the technical knowledge to answer properly.
                     </p>
                 </div>
+
+                <DoneForYou className="mt-8 bg-surface-soft" />
             </SectionWrapper>
 
             <SectionWrapper bg="gradient" className="text-center">

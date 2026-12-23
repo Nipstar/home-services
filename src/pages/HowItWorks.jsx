@@ -3,6 +3,8 @@ import SectionWrapper from '../components/ui/SectionWrapper';
 import FAQAccordion from '../components/ui/FAQAccordion';
 import Button from '../components/ui/Button';
 import OverlineTag from '../components/ui/OverlineTag';
+import RichText from '../components/ui/RichText';
+import DoneForYou from '../components/ui/DoneForYou';
 import { howItWorksFaqs } from '../data/faqs';
 
 export default function HowItWorks() {
@@ -42,7 +44,7 @@ export default function HowItWorks() {
         <>
             <SEOHead
                 title="How AI Voice Agents Work for Tradespeople | Plain English Guide"
-                description="We explain exactly how our AI phone answering works for UK tradespeople. No tech jargon, just exactly what happens when a customer calls."
+                description="See how an AI receptionist for tradespeople answers a call, captures the job, books the work and alerts you. Plain English, no tech waffle."
                 schema={schema}
                 path="/how-ai-voice-agents-work"
             />
@@ -64,8 +66,8 @@ export default function HowItWorks() {
                 <div className="max-w-4xl mx-auto">
                     <div className="space-y-12">
                         {[
-                            { num: '1', title: 'Your Phone Rings, You Can\'t Answer', text: "Normal day, hands full, phone buzzing. Instead of voicemail, call diverts to your AI voice agent. It's an automatic setting on your phone — ring standard 15 seconds, then divert." },
-                            { num: '2', title: 'Your AI Picks Up Like a Receptionist', text: "Answers instantly with your business name. 'Good morning, you're through to Dave's Plumbing.' It has a natural UK accent. It knows your trade, your services, your patch, your availability." },
+                            { num: '1', title: 'Your Phone Rings, You Can\'t Answer', text: "Normal day, hands full, phone buzzing. Instead of voicemail, call diverts to your AI voice agent. It's an automatic setting on your phone — ring standard 15 seconds, then divert. It works the same way at 9pm, so you get [after-hours call answering](/after-hours-calls-tradesmen) too." },
+                            { num: '2', title: 'Your AI Picks Up Like a Receptionist', text: "Answers instantly with your business name. 'Good morning, you're through to Dave's Plumbing.' It has a natural UK accent. It knows your trade, your services, your patch, your availability. Each [AI receptionist for tradespeople](/trades) is set up around the trade it's answering for." },
                             { num: '3', title: 'It Has a Proper Conversation', text: "It asks their name, address, what the problem is, and how urgent it is. It answers basic questions about your services and ballpark prices (if you want it to). It handles it exactly like a human receptionist would." },
                             { num: '4', title: 'You Get the Details Instantly', text: "The second they hang up, a summary is sent straight to your phone by text or email. You see the caller's name, number, postcode, exactly what they need, and whether it's an emergency." },
                             { num: '5', title: 'You Ring Back and Book the Job', text: "Armed with all the info, you ring back when you're free. 'Hi Sarah, I understand you've got a leaky kitchen tap in SO16? I can pop round Thursday morning if that works?' The job is secured before you even picked up the phone." }
@@ -79,7 +81,7 @@ export default function HowItWorks() {
                                 </div>
                                 <div className="pb-12 border-b border-border md:border-0 md:pb-0">
                                     <h3 className="text-2xl font-bold text-dark mb-4">{step.title}</h3>
-                                    <p className="text-lg text-text leading-relaxed">{step.text}</p>
+                                    <p className="text-lg text-text leading-relaxed"><RichText text={step.text} /></p>
                                 </div>
                             </div>
                         ))}
@@ -99,6 +101,10 @@ export default function HowItWorks() {
                         ))}
                     </div>
                 </div>
+            </SectionWrapper>
+
+            <SectionWrapper bg="white">
+                <DoneForYou />
             </SectionWrapper>
 
             <SectionWrapper bg="gradient" className="text-center">

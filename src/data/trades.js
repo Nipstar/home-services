@@ -4,11 +4,14 @@ export const trades = {
     plumbers: {
         name: 'Plumbers',
         slug: 'plumbers',
+        linkHeading: "AI Receptionist for Plumbers UK",
+        showDoneForYou: true,
+        missedCallsNote: "A burst pipe caller won't wait for you to finish the sink you're under. That's [what a missed call could cost a plumber](/missed-calls-costing-tradesmen-money): the emergency callout today and the bathroom refit that might have followed. A [call answering service for tradesmen](/after-hours-calls-tradesmen) asks whether water is flowing or it's a drip that can wait, then gets the details to you, whether it's mid-job on a Tuesday or a Sunday morning.",
         accent: '#3B82F6',
         icon: PlumberIcon,
         tagLine: 'Stop losing emergency callouts to the bloke who answers first',
-        title: 'AI Voice Agent for Plumbers UK | Never Miss Calls',
-        description: 'AI phone answering built for UK plumbers. Answers calls 24/7, captures job details, books appointments. From £97/mo.',
+        title: 'AI Receptionist for Plumbers UK | Voice Agent That Answers 24/7',
+        description: 'An AI receptionist for UK plumbers that answers calls 24/7, captures job details and books appointments while you are on the tools. From £97/mo.',
         h1: 'AI Voice Agent for Plumbers — Stop Losing Jobs to Missed Calls',
         opening: "You're under a sink, covered in who-knows-what, and your phone's going off for the third time in an hour. You can't answer — you're literally up to your elbows. By the time you ring back, they've already called two other plumbers and booked the one who picked up first. That emergency burst pipe job? Gone. The bathroom refit quote? Someone else's. All because you were busy doing actual plumbing.",
         painPoints: [
@@ -50,11 +53,14 @@ export const trades = {
     electricians: {
         name: 'Electricians',
         slug: 'electricians',
+        linkHeading: "AI Receptionist for Electricians",
+        showDoneForYou: true,
+        missedCallsNote: "When you're isolating a circuit or testing, the phone has to stay where it is. If the caller has a burning smell from a socket, they need somebody now, and that's when you see [what a missed call could cost an electrician](/missed-calls-costing-tradesmen-money). An [answering service for tradesmen](/after-hours-calls-tradesmen) flags the dangerous faults to you straight away and takes the details for fuse boards, EICRs and rewires so you can quote them later.",
         accent: '#EAB308',
         icon: ElectricianIcon,
         tagLine: "Your AI handles the calls while you're up a ladder with both hands full",
-        title: 'AI Voice Agent for Electricians UK | 24/7',
-        description: 'AI phone answering for UK electricians. Never miss an emergency callout or rewire quote while you are on the tools. From £97/mo.',
+        title: 'AI Receptionist for Electricians | 24/7 Call Answering',
+        description: 'An AI receptionist and call answering service for UK electricians. Emergency callouts and quote requests answered 24/7, with job details captured. From £97/mo.',
         h1: 'AI Voice Agent for Electricians — Work Safe, Stop Missing Calls',
         opening: "You're halfway through a rewire, there's cables everywhere, your hands are full, and you're not about to stop what you're doing to fish your phone out. Or you're up a ladder fitting a consumer unit and it's genuinely not safe to answer. Your phone rings four times today while you're working — and four potential customers ring someone else instead. That Part P certification job? Gone to a sparky who answered his phone.",
         painPoints: [
@@ -85,11 +91,14 @@ export const trades = {
     'heating-engineers': {
         name: 'Heating Engineers',
         slug: 'heating-engineers',
+        linkHeading: "Call Answering Service for Gas and Heating Engineers",
+        showDoneForYou: true,
+        missedCallsNote: "The winter rush is [how missed calls turn into lost jobs](/missed-calls-costing-tradesmen-money): you're fixing one boiler while the next three breakdowns ring out. Most of them don't stop at 5pm either. With [after-hours call handling for tradesmen](/after-hours-calls-tradesmen), a family with no heating gets asked for the boiler make and error code at 9pm and flagged as a priority, while annual services are booked in around them.",
         accent: '#F97316',
         icon: HeatingIcon,
         tagLine: 'Winter rush? Every boiler breakdown call answered instantly, day or night',
         title: 'AI Voice Agent for Heating Engineers UK | 24/7',
-        description: 'Capture every boiler breakdown lead with an AI voice agent. Answers calls 24/7, books services, handles the winter rush.',
+        description: 'A call answering service for gas and heating engineers, powered by a 24/7 AI voice agent. Boiler breakdowns answered, services booked and winter-rush calls captured.',
         h1: 'AI Voice Agents for Heating Engineers',
         opening: "It's January. It's minus 3 outside. Every boiler in your postcode has decided to pack it in at the same time. Your phone is ringing non-stop, you're already running behind on callouts, and you physically cannot answer while you're shoulder-deep in a combi boiler with a customer breathing down your neck. Meanwhile, every missed call is a £200+ emergency job walking straight to the next Gas Safe engineer on Google.",
         painPoints: [
@@ -118,11 +127,14 @@ export const trades = {
     builders: {
         name: 'Builders',
         slug: 'builders',
+        linkHeading: "AI Receptionist for Builders",
+        showDoneForYou: true,
+        roiNote: "It's worth reading [the UK missed-call figures](/missed-calls-costing-tradesmen-money) with your own quotes in mind. Extension and loft enquiries tend to come in while you're managing a site, or in the evening once people are home. Professional call answering for builders means those callers get asked about drawings and planning permission there and then, and [after-hours call answering for tradesmen](/after-hours-calls-tradesmen) saves you a Sunday night of ringing people back.",
         accent: '#DC2626',
         icon: BuilderIcon,
         tagLine: 'Customers say builders never ring back. Prove them wrong.',
         title: 'AI Voice Agent for Builders UK | Never Miss Quotes',
-        description: 'Stop losing extension quotes. AI voice agents for builders handling site calls, new enquiries, and supplier questions 24/7.',
+        description: 'An AI receptionist for builders that answers site calls, captures quote requests and handles supplier questions 24/7. Professional call answering without hiring office staff.',
         h1: 'AI Voice Agents for Builders — Catch Every Quote Request',
         opening: "Let's be honest — builders have a reputation for not returning calls. You know it, your customers know it, there's entire Mumsnet threads about it. But it's not because you don't care. It's because you're on a roof, driving a digger, mixing concrete, or managing three subcontractors at once. You're running a business AND doing the physical graft. Something's got to give, and usually it's the phone.",
         painPoints: [
@@ -151,13 +163,14 @@ export const trades = {
     locksmiths: {
         name: 'Locksmiths',
         slug: 'locksmiths',
+        linkHeading: "AI Voice Agents for Locksmiths",
         accent: '#D4A017',
         icon: LocksmithIcon,
         tagLine: "2am lockout call? Your AI's already on it before they try someone else",
         title: 'Urgent 24/7 AI Phone Answering for Locksmiths',
         description: 'Win every emergency lockout call. 24/7 AI voice answering for UK locksmiths. Instant response, instant alerts.',
         h1: 'AI Voice Agents for Locksmiths',
-        opening: "Someone's locked out at 2am. It's raining. Their kid's asleep inside. They're standing on their doorstep frantically Googling 'emergency locksmith near me' and calling every number that comes up. The first locksmith to answer gets the job. Not the best locksmith. Not the cheapest. The first one to pick up the phone.",
+        opening: "Someone's locked out at 2am. It's raining. Their kid's asleep inside. They're standing on their doorstep frantically Googling 'emergency locksmith near me' and calling every number that comes up. The first locksmith to answer gets the job. Not the best locksmith. Not the cheapest. The first one to pick up the phone. That's [why missed calls lose the job](/missed-calls-costing-tradesmen-money).",
         painPoints: [
             "Emergency lockouts happen 24/7 and your competition is whoever answers first",
             "You're on a lock change and miss two emergency calls — both worth £150+",
@@ -218,6 +231,9 @@ export const trades = {
     cleaners: {
         name: 'Cleaners',
         slug: 'cleaners',
+        linkHeading: "Answering Service for Cleaners",
+        showDoneForYou: true,
+        missedCallsNote: "End-of-tenancy calls come with a check-out date attached, so people keep ringing round until somebody can fit them in. It's worth knowing [what unanswered calls cost over a year](/missed-calls-costing-tradesmen-money) when each clean is £200 or more. [Evening and weekend call answering](/after-hours-calls-tradesmen) picks up the customers who work 9 to 5, and takes the regulars' rebookings while the Hoover's running.",
         accent: '#06B6D4',
         icon: CleanerIcon,
         tagLine: 'Always at client properties? AI handles bookings while you focus on the clean',
@@ -326,6 +342,7 @@ export const trades = {
     handymen: {
         name: 'Handymen',
         slug: 'handymen',
+        linkHeading: "Handyman AI Voice Agent",
         accent: '#8B5CF6',
         icon: HandymanIcon,
         tagLine: 'Diverse jobs, high volume, no time for phone tag — AI handles it all',
@@ -362,6 +379,7 @@ export const trades = {
     'pest-control': {
         name: 'Pest Control',
         slug: 'pest-control',
+        linkHeading: "Pest Control Answering Service",
         accent: '#B91C1C',
         icon: PestControlIcon,
         tagLine: 'Wasp nests and rat infestations need immediate response — AI answers every panic call',

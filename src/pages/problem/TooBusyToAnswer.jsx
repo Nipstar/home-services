@@ -13,7 +13,7 @@ export default function TooBusyToAnswer() {
                 "Every successful one-man-band or small trade business hits the same brick wall. It's the point where you have exactly enough work to be run off your feet, but not quite enough guaranteed long-term revenue to justify hiring a £25,000-a-year full-time receptionist.",
                 "This is the 'Too Busy Trap'. Because you are busy doing the work, you stop answering the phone to new enquiries. Because you stop answering new enquiries, your pipeline for next month dries up. Because your pipeline dries up, you have a quiet month next month.",
                 "So you spend money on advertising again. The phone rings. You get busy. You stop answering the phone. The cycle repeats.",
-                "The only way to break the feast-or-famine cycle is to decouple your lead generation from your physical time. Your new enquiries need to be captured, triaged, and booked while you are busy earning today's money."
+                "The only way to break the feast-or-famine cycle is to decouple your lead generation from your physical time. Your new enquiries need to be captured, triaged, and booked while you are busy earning today's money. That's the job of [affordable call answering services for tradespeople](/after-hours-calls-tradesmen), and it costs a lot less than a full-time receptionist."
             ]}
             bulletPoints={[
                 "The feast-or-famine cycle is caused by poor lead capture during busy periods",

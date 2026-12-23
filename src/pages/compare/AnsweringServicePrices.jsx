@@ -23,8 +23,9 @@ export default function AnsweringServicePrices() {
                 { feature: "Spam Call Charges", ai: "Filtered instantly; no charge", competitor1: "You often pay the base fee if they answer a spammer" }
             ]}
             conclusionTitle="Why Per-Call Pricing Punishes Success"
-            conclusionText1="When you run a marketing campaign or hit the winter boiler rush, your phone rings constantly. Under a traditional model, your bill skyrockets just when you're busiest, often hitting £200-£300 a month."
-            conclusionText2="With an AI Voice Agent, you pay a predictable, flat or easily managed software fee. You aren't punished for having a successful marketing month."
+            conclusionText1="With an AI Voice Agent, you pay a predictable, flat or easily managed software fee, from £97 a month. You aren't punished for having a successful marketing month, and it doubles as [after-hours call answering for tradesmen](/after-hours-calls-tradesmen)."
+            conclusionText2="Under a traditional per-call model, your bill skyrockets just when you're busiest. When you run a marketing campaign or hit the winter boiler rush, your phone rings constantly, and it often ends up at £200-£300 a month."
+            conclusionText3="CallsBooked is the done-for-you comparison: £395 a month with no setup fee. It costs more than running your own agent because the answering, booking and review chasing are handled for you."
         />
     );
 }

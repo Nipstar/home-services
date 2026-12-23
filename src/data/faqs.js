@@ -25,3 +25,12 @@ export const pricingFaqs = [
     { q: "Is there a contract?", a: "No contract at all. Everything is on a 30-day rolling basis. Cancel anytime with a single click — no fees, no hassle." },
     { q: "Are there any hidden costs for the integrations?", a: "No. Connecting your AI agent to your existing calendar, CRM, or booking software is included in the Professional and Premium plans." }
 ];
+
+export const afterHoursFaqs = [
+    { q: "Does it only answer after hours?", a: "No. It answers whenever you can't get to the phone, including during the working day. Your phone rings as normal first, then diverts to your agent." },
+    { q: "Is evening and weekend cover included in every plan?", a: "24/7 cover is included in the Professional and Growth plans. The Starter plan covers business hours, so it suits you if daytime missed calls are the main problem." },
+    { q: "What if someone has a genuine emergency?", a: "You set the rules. A burst pipe, or no heating with a baby in the house, can trigger an immediate alert or be put through to you." },
+    { q: "Can it book appointments in my diary?", a: "Yes. It integrates with Tradify, ServiceM8 and Google Calendar, or it captures the details for you to book manually." },
+    { q: "Do I keep my existing phone number?", a: "Yes. You divert your current mobile or landline to your agent, so your customers never see a different number." },
+    { q: "Will my customers know it's AI?", a: "Most can't tell. It has a natural voice, a UK accent and holds a proper conversation." }
+];

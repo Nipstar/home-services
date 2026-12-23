@@ -23,8 +23,8 @@ export default function BestAnsweringServiceTradesmen() {
                 { feature: "Budget Friendly", ai: "Affordable SaaS pricing (£97+)", competitor1: "Expensive per-call billing", competitor2: "Free" }
             ]}
             conclusionTitle="The Shift to AI in Home Services"
-            conclusionText1="For years, tradesmen had to choose between looking unprofessional with voicemail, or paying extortionate fees for call centres that didn't understand the work."
-            conclusionText2="AI has changed the equation. By offering instant response times, trade-specific knowledge, and 24/7 reliability at a fraction of the cost, AI Voice Agents are now widely considered the best answering solution for independent UK home service businesses."
+            conclusionText1="AI has changed the equation. By offering instant response times, trade-specific knowledge, and 24/7 reliability at a fraction of the cost, AI Voice Agents are now widely considered the best answering solution for independent UK home service businesses."
+            conclusionText2="Before that, tradesmen had to choose between looking unprofessional with voicemail, or paying extortionate fees for call centres that didn't understand the work."
         />
     );
 }

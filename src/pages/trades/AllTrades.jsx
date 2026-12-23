@@ -3,6 +3,7 @@ import SEOHead from '../../components/layout/SEOHead';
 import SectionWrapper from '../../components/ui/SectionWrapper';
 import OverlineTag from '../../components/ui/OverlineTag';
 import Button from '../../components/ui/Button';
+import RichText from '../../components/ui/RichText';
 import { trades } from '../../data/trades';
 
 export default function AllTrades() {
@@ -11,8 +12,8 @@ export default function AllTrades() {
     return (
         <>
             <SEOHead
-                title="AI Voice Agents for UK Tradespeople | All Supported Trades"
-                description="We build bespoke AI phone answering agents for plumbers, electricians, builders, roofers, and every other UK home service trade."
+                title="AI Voice Agents for Tradespeople | Call Answering by Trade"
+                description="Find an AI voice agent built for your trade, from plumbers and electricians to builders and locksmiths. Calls answered 24/7, job details captured and work booked."
                 path="/trades"
             />
 
@@ -21,7 +22,7 @@ export default function AllTrades() {
                 <div className="max-w-3xl mx-auto">
                     <OverlineTag>CHOOSE YOUR TRADE</OverlineTag>
                     <h1 className="text-4xl md:text-5xl lg:text-6xl font-display text-white mb-6 leading-tight">
-                        Built Specifically for <span className="text-primary-light">Your Business</span>
+                        AI Voice Agents for <span className="text-primary-light">Tradespeople</span>
                     </h1>
                     <p className="text-lg text-white/70 mb-8">
                         Every trade is different. A boiler breakdown isn't the same as a garden redesign. We train our AI voice agents to understand the exact terminology, pricing, and emergencies of your specific trade.
@@ -31,6 +32,13 @@ export default function AllTrades() {
 
             {/* Trades Grid */}
             <SectionWrapper bg="soft">
+                <div className="max-w-3xl mx-auto text-center mb-16">
+                    <h2 className="font-display text-3xl md:text-4xl text-dark mb-6">Call answering that knows your trade</h2>
+                    <p className="text-lg text-text leading-relaxed">
+                        <RichText text="Whatever you do, the phone rings when you can't get to it. An [answering service for tradesmen](/after-hours-calls-tradesmen) picks up on site, in the evening and at weekends, takes the job details and passes them on. If you're not sure it's worth it, start with [how much missed calls cost tradesmen](/missed-calls-costing-tradesmen-money), then find your trade below." />
+                    </p>
+                </div>
+
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {allTradesList.map((trade) => {
                         const Icon = trade.icon;
@@ -48,7 +56,7 @@ export default function AllTrades() {
 
                                 <div className="flex items-start justify-between mb-6">
                                     <div>
-                                        <h3 className="text-xl font-bold text-dark mb-2">{trade.name}</h3>
+                                        <h3 className="text-xl font-bold text-dark mb-2">{trade.linkHeading || trade.name}</h3>
                                         <p className="text-sm text-text-light pr-4">{trade.tagLine}</p>
                                     </div>
                                     <div

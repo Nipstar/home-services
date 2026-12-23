@@ -2,6 +2,8 @@ import SEOHead from './SEOHead';
 import SectionWrapper from '../ui/SectionWrapper';
 import OverlineTag from '../ui/OverlineTag';
 import Button from '../ui/Button';
+import RichText from '../ui/RichText';
+import DoneForYou from '../ui/DoneForYou';
 
 export default function CompareTemplate({
     title,
@@ -14,7 +16,8 @@ export default function CompareTemplate({
     tableRows,
     conclusionTitle,
     conclusionText1,
-    conclusionText2
+    conclusionText2,
+    conclusionText3
 }) {
     const schema = {
         "@context": "https://schema.org",
@@ -85,15 +88,22 @@ export default function CompareTemplate({
                     <div className="max-w-3xl mx-auto mt-16 p-8 bg-surface-soft border border-border rounded-2xl">
                         <h3 className="font-display text-2xl text-dark mb-4">{conclusionTitle}</h3>
                         <p className="text-text leading-relaxed">
-                            {conclusionText1}
+                            <RichText text={conclusionText1} />
                         </p>
                         {conclusionText2 && (
                             <p className="text-text leading-relaxed mt-4">
-                                {conclusionText2}
+                                <RichText text={conclusionText2} />
+                            </p>
+                        )}
+                        {conclusionText3 && (
+                            <p className="text-text leading-relaxed mt-4">
+                                <RichText text={conclusionText3} />
                             </p>
                         )}
                     </div>
                 )}
+
+                <DoneForYou className="mt-8 bg-surface-soft" />
             </SectionWrapper>
 
             {/* CTA */}
