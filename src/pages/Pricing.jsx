@@ -261,20 +261,6 @@ export default function Pricing() {
                                         </div>
                                     )}
 
-                                    {/* Micro-testimonials */}
-                                    <div className="mt-6 pt-6 border-t border-border">
-                                        <div className="grid md:grid-cols-2 gap-4">
-                                            <blockquote className="text-sm text-text italic">
-                                                "Best thing I've done for my business this year."
-                                                <footer className="text-xs text-text-light mt-1 not-italic font-medium">— Dave, Plumber</footer>
-                                            </blockquote>
-                                            <blockquote className="text-sm text-text italic">
-                                                "Paid for itself in the first week. Wish I'd done it sooner."
-                                                <footer className="text-xs text-text-light mt-1 not-italic font-medium">— Sarah, Electrician</footer>
-                                            </blockquote>
-                                        </div>
-                                    </div>
-
                                     {/* Payment Buttons */}
                                     <div className="mt-8">
                                         <PaymentButtons

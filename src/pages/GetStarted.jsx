@@ -230,16 +230,6 @@ export default function GetStarted() {
                 </div>
             </section>
 
-            {/* ─── Testimonial Strip ─────────────────────────── */}
-            <div className="bg-dark py-5">
-                <div className="max-w-4xl mx-auto px-5 md:px-8 text-center">
-                    <p className="text-white/90 text-sm md:text-base italic">
-                        "Best thing I've done for my business this year. Haven't missed a call since."
-                    </p>
-                    <p className="text-white/80 text-xs mt-1">— Dave, Plumber, Hampshire</p>
-                </div>
-            </div>
-
             {/* ─── 3 Benefit Cards ────────────────────────────── */}
             <section className="bg-white py-16 md:py-20">
                 <div className="max-w-5xl mx-auto px-5 md:px-8">
@@ -315,14 +305,6 @@ export default function GetStarted() {
                                     chatbotTier: tierId,
                                 }))}
                             />
-
-                            {/* Social proof between sections */}
-                            <div className="bg-white rounded-xl border border-border p-5 text-center">
-                                <p className="text-text italic text-sm">
-                                    "I was sceptical about AI answering my calls. After a week I wondered how I managed without it."
-                                </p>
-                                <p className="text-text-light text-xs mt-2">— Mark, Electrician, Surrey</p>
-                            </div>
 
                             {/* Order Form */}
                             <div className="bg-white rounded-2xl border border-border shadow-card p-6 md:p-8" data-step="2">

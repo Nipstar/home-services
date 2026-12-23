@@ -9,14 +9,12 @@ import FeatureCard from '../components/ui/FeatureCard';
 import TradeCard from '../components/ui/TradeCard';
 import StatCard from '../components/ui/StatCard';
 import StepCard from '../components/ui/StepCard';
-import TestimonialCard from '../components/ui/TestimonialCard';
 import DemoSection from '../components/ui/DemoSection';
 import RichText from '../components/ui/RichText';
 import DoneForYou from '../components/ui/DoneForYou';
 import MissedCallCalculator from '../components/ui/MissedCallCalculator';
 import { features } from '../data/features';
 import { trades } from '../data/trades';
-import { testimonials } from '../data/testimonials';
 import { stats } from '../data/stats';
 import { MoreTradesIcon } from '../components/svg/TradeIcons';
 import PremiumTrustBadges from '../components/ui/PremiumTrustBadges';
@@ -198,23 +196,6 @@ export default function Home() {
 
                 <div className="text-center">
                     <Button href="/pricing" variant="primary">Get Started — Less Than a Meal Deal a Day</Button>
-                </div>
-            </SectionWrapper>
-
-            {/* Testimonials */}
-            <SectionWrapper bg="soft">
-                <div className="text-center max-w-3xl mx-auto mb-16">
-                    <OverlineTag>REAL RESULTS</OverlineTag>
-                    <h2 className="font-display text-3xl md:text-4xl lg:text-5xl text-dark mb-12">
-                        What Tradespeople Are Saying
-                    </h2>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                    {testimonials.map((t, i) => (
-                        <TestimonialCard key={i} {...t} />
-                    ))}
-                    {/* TODO: Replace with real testimonials when available */}
                 </div>
             </SectionWrapper>
 
