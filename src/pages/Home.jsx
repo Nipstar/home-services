@@ -1,4 +1,5 @@
 import SEOHead from '../components/layout/SEOHead';
+import ReviewCard from '../components/ui/ReviewCard';
 import SectionWrapper from '../components/ui/SectionWrapper';
 import Button from '../components/ui/Button';
 import OverlineTag from '../components/ui/OverlineTag';
@@ -14,6 +15,7 @@ import RichText from '../components/ui/RichText';
 import DoneForYou from '../components/ui/DoneForYou';
 import MissedCallCalculator from '../components/ui/MissedCallCalculator';
 import { features } from '../data/features';
+import { reviews } from '../data/reviews';
 import { trades } from '../data/trades';
 import { stats } from '../data/stats';
 import { MoreTradesIcon } from '../components/svg/TradeIcons';
@@ -196,6 +198,25 @@ export default function Home() {
 
                 <div className="text-center">
                     <Button href="/pricing" variant="primary">Get Started — Less Than a Meal Deal a Day</Button>
+                </div>
+            </SectionWrapper>
+
+            {/* Reviews of Antek Automation, who build and run the service */}
+            <SectionWrapper bg="soft">
+                <div className="text-center max-w-3xl mx-auto mb-16">
+                    <OverlineTag>GOOGLE REVIEWS</OverlineTag>
+                    <h2 className="font-display text-3xl md:text-4xl lg:text-5xl text-dark mb-6">
+                        What Clients Say About Antek Automation
+                    </h2>
+                    <p className="text-lg text-text">
+                        Antek Automation builds and runs these AI voice agents. These reviews cover all of our work, including websites and automation.
+                    </p>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                    {reviews.map(review => (
+                        <ReviewCard key={review.author} {...review} />
+                    ))}
                 </div>
             </SectionWrapper>
 

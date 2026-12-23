@@ -22,7 +22,7 @@ Help UK tradespeople (plumbers, electricians, builders, etc.) capture every cust
 ## Main Navigation Structure
 
 ### Primary Pages
-- Home: / - Main landing page with hero, features, missed-call calculator
+- Home: / - Main landing page with hero, features, missed-call calculator, Google reviews of Antek Automation
 - Pricing: /pricing - Three pricing tiers (Starter, Professional, Growth)
 - How It Works: /how-ai-voice-agents-work - Step-by-step explanation
 - All Trades: /trades - Grid of all supported trades
