@@ -239,7 +239,7 @@ export default function Pricing() {
                             {/* Urgency bar */}
                             <div className="bg-gradient-to-r from-primary/5 to-primary-light/5 rounded-2xl p-6 border border-primary/10 text-center">
                                 <p className="font-semibold text-dark mb-1">Free setup this month (usually £149)</p>
-                                <p className="text-sm text-text">Average setup time: 24 hours. Join 50+ UK tradespeople already using AI.</p>
+                                <p className="text-sm text-text">Average setup time: 24 hours.</p>
                             </div>
 
                             {/* Step 3: Order Form */}
