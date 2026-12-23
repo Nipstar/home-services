@@ -59,7 +59,7 @@ export default function Home() {
                             <Button href="#demo" variant="secondary">Hear Our AI In Action</Button>
                         </div>
                         <p className="text-sm text-text-light font-medium mb-8">
-                            Starting from £97/month &middot; No contracts &middot; Live in 24 hours
+                            From £97/month &middot; 24/7 cover from £157/month &middot; No contracts &middot; Live in 24 hours
                         </p>
 
                         <div className="mt-8 pt-6 border-t border-gray-100">

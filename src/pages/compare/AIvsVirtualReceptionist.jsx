@@ -18,7 +18,7 @@ export default function AIvsVirtualReceptionist() {
                 { feature: "Cost", ai: "From £97/month fixed", competitor1: "£1.00 - £2.50 per call (£150+ monthly)" },
                 { feature: "Speed to Answer", ai: "Under 1 second (always first ring)", competitor1: "Usually 3 - 5 rings (can vary in peak times)" },
                 { feature: "Trade Knowledge", ai: "Custom trained on your specific services", competitor1: "Generic message taking (staff handle multple industries)" },
-                { feature: "After-Hours Catch", ai: "Standard feature (24/7/365 at no extra rate)", competitor1: "Often costs extra for out-of-hours coverage" },
+                { feature: "After-Hours Catch", ai: "24/7/365 from £157/month, with no out-of-hours rates", competitor1: "Often costs extra for out-of-hours coverage" },
                 { feature: "Call Capacity", ai: "Can handle unlimited concurrent callers", competitor1: "Limited by the number of human staff available" },
                 { feature: "Call Transcription", ai: "Full SMS + Email transcript sent instantly", competitor1: "Usually a brief summary email" }
             ]}

@@ -129,7 +129,7 @@ export default function MissedCallsStats() {
                         An AI voice agent answers instantly, captures the exact details of the job and lets you focus on the work that pays. It covers you while you're on the tools, and it works as <RichText text="[after-hours call answering for tradesmen](/after-hours-calls-tradesmen)" /> too.
                     </p>
                     <p>
-                        Plans start from £97 a month with no contract. <RichText text="[See plans and pricing](/pricing)" />.
+                        Plans start from £97 a month, or £157 with 24/7 cover, with no contract. <RichText text="[See plans and pricing](/pricing)" />.
                     </p>
                 </div>
 

@@ -8,6 +8,7 @@ import TradeCard from '../ui/TradeCard';
 import MiniPricingCard from '../ui/MiniPricingCard';
 import RichText from '../ui/RichText';
 import DoneForYou from '../ui/DoneForYou';
+import { plans } from '../../data/pricing';
 import { trades } from '../../data/trades';
 
 export default function TradeTemplate({ slug }) {
@@ -34,7 +35,7 @@ export default function TradeTemplate({ slug }) {
                 "provider": { "@type": "Organization", "name": "AI Voice Agents for Home Services" },
                 "offers": {
                     "@type": "Offer",
-                    "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "GBP", "price": "29" }
+                    "priceSpecification": { "@type": "PriceSpecification", "priceCurrency": "GBP", "price": String(plans[0].price) }
                 }
             },
             {

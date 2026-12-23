@@ -199,7 +199,7 @@ export const trades = {
         icon: RooferIcon,
         tagLine: 'Storm damage emergencies answered instantly — capture leads while competitors miss out',
         title: 'AI Voice Agent for Roofers | Never Miss Storm Leads',
-        description: 'AI answering for UK roofers. Capture storm damage callouts, re-roof quotes, and insurance work 24/7. From £97/mo.',
+        description: 'AI answering for UK roofers. Capture storm damage callouts, re-roof quotes, and insurance work 24/7.',
         h1: 'AI Voice Agent for Roofers — Catch Every Emergency Storm Call',
         opening: "It's the middle of a storm. Tiles are blowing off roofs across your area. Your phone should be ringing off the hook — but you're already up a ladder, tarpaulin in hand, wind howling, trying to make a roof safe. By the time you climb down, you've missed eight calls. Seven of them have already rung another roofer. That's potentially £2,000-3,000 in emergency work gone in an afternoon.",
         painPoints: [
@@ -260,7 +260,7 @@ export const trades = {
             { role: 'agent', text: "Brilliant. Rachel, you'll hear from us this afternoon. Thanks for calling!" }
         ],
         roiJobValue: '£200-400',
-        roiDescription: "Average end-of-tenancy clean: £200-400. Regular weekly clean: £60-100 = £3,000+ per year per client. Missing just two end-of-tenancy bookings a week is £1,600-3,200 lost monthly revenue. Your AI captures those calls for £97/month.",
+        roiDescription: "Average end-of-tenancy clean: £200-400. Regular weekly clean: £60-100 = £3,000+ per year per client. Missing just two end-of-tenancy bookings a week is £1,600-3,200 lost monthly revenue. Your AI captures those calls from £97/month.",
         faqs: [
             { q: "Can it take bookings directly into my calendar?", a: "Yes. It integrates with Google Calendar or your booking system to schedule cleans, or simply captures details for you to confirm manually." },
             { q: "Will it give quotes over the phone?", a: "If you provide a standard price list, yes. Or it can say 'quotes provided within 24 hours' and pass the details to you." },
@@ -274,7 +274,7 @@ export const trades = {
         icon: LandscaperIcon,
         tagLine: 'Spring rush overwhelming you? AI handles enquiries while you\'re on the tools',
         title: 'AI Voice Agent for Landscapers | Garden Design Leads',
-        description: 'Capture garden design leads and maintenance bookings 24/7. AI for UK landscapers and gardeners. From £97/mo.',
+        description: 'Capture garden design leads and maintenance bookings 24/7. AI for UK landscapers and gardeners.',
         h1: 'AI Voice Agent for Landscapers — Never Miss a Garden Project Lead',
         opening: "It's April. The sun's out. Everyone suddenly wants their garden sorted. You're knee-deep in soil, laying a new patio, mower running, strimmer screaming, and your phone's going mental in your pocket. You can't answer. Three missed calls before lunch — one wanted a full garden redesign (£8k job), one wanted decking (£4k), and one wanted weekly mowing (£1,200/year). All three booked someone who answered their phone.",
         painPoints: [
@@ -296,7 +296,7 @@ export const trades = {
             { role: 'agent', text: "Thanks Simon. You'll get a call back this evening to arrange a free consultation and quote. Looking forward to transforming your garden!" }
         ],
         roiJobValue: '£3,000-10,000',
-        roiDescription: "Average garden redesign: £5,000-15,000. Patio or decking: £3,000-8,000. Yearly maintenance contract: £1,500-3,000. Missing one big project lead per month = £5,000-15,000 in lost annual revenue. AI costs £97/month.",
+        roiDescription: "Average garden redesign: £5,000-15,000. Patio or decking: £3,000-8,000. Yearly maintenance contract: £1,500-3,000. Missing one big project lead per month = £5,000-15,000 in lost annual revenue. AI costs from £97/month.",
         faqs: [
             { q: "Can it handle weather-related rescheduling?", a: "Yes. Customers can call to reschedule and the AI captures new preferred dates, reducing admin burden on you." },
             { q: "Does it know the difference between maintenance and projects?", a: "Absolutely. It asks qualifying questions to determine whether it's a mow-and-go job or a full landscape design, routing each appropriately." },
@@ -310,7 +310,7 @@ export const trades = {
         icon: PainterIcon,
         tagLine: 'Both hands on a brush? AI answers while you work',
         title: 'AI Voice Agent for Painters & Decorators UK',
-        description: 'AI phone answering for painters and decorators. Capture quotes while you paint. Never miss a job. From £97/mo.',
+        description: 'AI phone answering for painters and decorators. Capture quotes while you paint. Never miss a job.',
         h1: 'AI Voice Agent for Painters & Decorators — Focus on the Finish, Not the Phone',
         opening: "You're up a ladder, brush in one hand, cutting in a ceiling edge, paint tray balanced precariously on the top step. Your phone rings. You can't answer — your hands are literally covered in paint. By the time you've climbed down, wiped your hands, and checked your phone, that's three missed calls. One was a whole-house internal repaint (£3k job). They've already booked Gary from down the road.",
         painPoints: [
@@ -332,7 +332,7 @@ export const trades = {
             { role: 'agent', text: "Thanks Karen. Expect a call back and quote within 24 hours." }
         ],
         roiJobValue: '£600-3,000',
-        roiDescription: "Average room repaint: £300-600. Full house internal: £2,000-5,000. External render painting: £3,000-8,000. Missing even one full-house job per month = £24,000-60,000 lost per year. AI costs £97/month.",
+        roiDescription: "Average room repaint: £300-600. Full house internal: £2,000-5,000. External render painting: £3,000-8,000. Missing even one full-house job per month = £24,000-60,000 lost per year. AI costs from £97/month.",
         faqs: [
             { q: "Can it give ballpark prices?", a: "Yes, if you provide standard rates (e.g., £200 per room). Or it can simply say 'All quotes provided in writing after a site visit.'" },
             { q: "Does it know about prep work and materials?", a: "We train it on your standard process, so it can explain that quotes include prep, materials, and finish coats as standard." },
@@ -347,7 +347,7 @@ export const trades = {
         icon: HandymanIcon,
         tagLine: 'Diverse jobs, high volume, no time for phone tag — AI handles it all',
         title: 'AI Voice Agent for Handymen | Capture Every Job',
-        description: 'AI answering for UK handymen. Handles flat-pack assembly to fence repairs. Books jobs 24/7. From £97/mo.',
+        description: 'AI answering for UK handymen. Handles flat-pack assembly to fence repairs. Books jobs 24/7.',
         h1: 'AI Voice Agent for Handymen — More Jobs, Less Admin',
         opening: "You're the go-to person in your area for 'everything else'. Flat-pack assembly, fence repairs, shelf fitting, TV mounting, grouting, gate fixing — you name it, you do it. Which is brilliant for business but murder for your phone. You're doing three small jobs a day across town, and your phone rings every 20 minutes. Half the time you're mid-job and can't answer. You're losing £30-80 jobs all day, every day.",
         painPoints: [
@@ -369,7 +369,7 @@ export const trades = {
             { role: 'agent', text: "Perfect. You'll hear from us this afternoon. Thanks for calling!" }
         ],
         roiJobValue: '£80-300',
-        roiDescription: "Average handyman job: £80-200. Flat-pack assembly: £50-100. Kitchen fitting: £500-1,000. High-volume, quick-turnaround work. Missing 5-10 small jobs per week = £2,000-4,000 lost monthly. AI costs £97/month.",
+        roiDescription: "Average handyman job: £80-200. Flat-pack assembly: £50-100. Kitchen fitting: £500-1,000. High-volume, quick-turnaround work. Missing 5-10 small jobs per week = £2,000-4,000 lost monthly. AI costs from £97/month.",
         faqs: [
             { q: "I do loads of different jobs — can the AI handle that?", a: "Yes. We train it on your full service list so it knows whether you do plumbing, electrics, carpentry, or general maintenance." },
             { q: "Can it give prices for common jobs?", a: "If you provide a standard rate card (e.g., £45/hour or £80 flat-pack assembly), yes. Otherwise it captures details for you to quote." },
@@ -456,7 +456,7 @@ export const trades = {
         icon: BathroomFitterIcon,
         tagLine: 'High-value bathroom projects — AI captures quotes while you\'re on the tools',
         title: 'AI Voice Agent for Bathroom Fitters | Quote Capture',
-        description: 'Never miss a bathroom fitting quote again. AI for UK bathroom fitters. Captures leads 24/7. From £97/mo.',
+        description: 'Never miss a bathroom fitting quote again. AI for UK bathroom fitters. Captures leads 24/7.',
         h1: 'AI Voice Agent for Bathroom Fitters — Focus on Fitting, Not Phone Tag',
         opening: "You're in the middle of tiling a wet room. Adhesive's mixed, tiles are cut, you're in the zone. Your phone rings. Then again. You can't answer — you've got tile adhesive on your hands and a half-set mix that'll go off if you stop. That missed call was someone wanting a full bathroom refit (£6k job). By the time you ring back at 5pm, they've already got two other quotes lined up and yours is an afterthought.",
         painPoints: [
@@ -480,7 +480,7 @@ export const trades = {
             { role: 'agent', text: "Brilliant Sophie. Expect a call this afternoon. Thanks for choosing Premier!" }
         ],
         roiJobValue: '£4,000-10,000',
-        roiDescription: "Average bathroom refit: £4,000-8,000. Wet room installation: £6,000-12,000. Ensuite addition: £5,000-10,000. Missing just ONE quote per month = £48,000-96,000 lost per year. AI costs £97/month.",
+        roiDescription: "Average bathroom refit: £4,000-8,000. Wet room installation: £6,000-12,000. Ensuite addition: £5,000-10,000. Missing just ONE quote per month = £48,000-96,000 lost per year. AI costs from £97/month.",
         faqs: [
             { q: "Can it discuss product choices like suites and tiles?", a: "It can capture preferences (e.g., walk-in shower vs bath) but directs detailed design discussions to your consultation, which is more appropriate." },
             { q: "Does it handle both supply-and-fit and labour-only jobs?", a: "Yes. It asks whether the customer has already purchased materials or needs you to supply everything." },
@@ -494,7 +494,7 @@ export const trades = {
         icon: WindowFitterIcon,
         tagLine: 'Double glazing quotes and FENSA questions answered while you\'re installing',
         title: 'AI Voice Agent for Window Fitters | FENSA Approved',
-        description: 'AI answering for UK window and door fitters. Captures quotes for double glazing, UPVC, and installations. From £97/mo.',
+        description: 'AI answering for UK window and door fitters. Captures quotes for double glazing, UPVC, and installations.',
         h1: 'AI Voice Agent for Window Fitters — Capture Every Installation Lead',
         opening: "You're halfway up scaffolding, fitting a bay window, power tools screaming, and your phone's ringing in your back pocket. You can't answer — you're holding a sheet of glass and balancing on a plank. That missed call was someone wanting eight windows and a new front door (£8k job). They've moved on to the next company. You've just lost a week's worth of work because you were physically unable to pick up the phone.",
         painPoints: [
@@ -531,7 +531,7 @@ export const trades = {
         icon: CarpetFitterIcon,
         tagLine: 'Quick turnaround, high volume — AI captures bookings while you\'re laying carpet',
         title: 'AI Voice Agent for Carpet Fitters | Booking Service',
-        description: 'AI answering for UK carpet and vinyl fitters. Captures measurements, bookings, and quotes 24/7. From £97/mo.',
+        description: 'AI answering for UK carpet and vinyl fitters. Captures measurements, bookings, and quotes 24/7.',
         h1: 'AI Voice Agent for Carpet Fitters — More Jobs, Less Phone Tag',
         opening: "You're on your knees, stretching carpet across a living room, gripper rods in place, knee kicker in hand. Your phone rings. You can't answer — you're mid-stretch and if you stop now, the carpet will shift. That call was someone wanting three bedrooms carpeted this week (£1,200 job). By the time you finish at 3pm and call back, they've booked someone who answered immediately.",
         painPoints: [

@@ -35,6 +35,6 @@ export const features = [
         heading: 'Costs Less Than a Round of Drinks',
         iconBgClass: 'bg-[#F0FDFA]',
         icon: CoinIcon,
-        description: "From around £97 a month. No contracts, no setup fees, cancel anytime. One extra job a month and it's paid for itself ten times over."
+        description: "From £97 a month, or £157 with 24/7 cover. No contracts, no setup fees, cancel anytime. One extra job a month and it's paid for itself ten times over."
     }
 ];

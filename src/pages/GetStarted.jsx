@@ -204,7 +204,7 @@ export default function GetStarted() {
                                 Stop Losing Jobs to Missed Calls
                             </h1>
                             <p className="text-lg md:text-xl text-text leading-relaxed mb-8">
-                                AI answers your phone 24/7. Sounds human. Books jobs. For less than a meal deal a day.
+                                AI answers your phone 24/7. Sounds human. Books jobs.
                             </p>
                             <button
                                 type="button"
@@ -214,7 +214,7 @@ export default function GetStarted() {
                                 See Plans & Pricing &darr;
                             </button>
                             <p className="text-sm text-text-light font-medium mb-8">
-                                Starting from £97/month &middot; No contracts &middot; Live in 24 hours
+                                From £97/month &middot; 24/7 cover from £157/month &middot; No contracts &middot; Live in 24 hours
                             </p>
 
                             <div className="mt-8 pt-6 border-t border-gray-100">

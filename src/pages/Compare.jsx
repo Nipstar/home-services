@@ -55,7 +55,7 @@ export default function Compare() {
                             </tr>
                             <tr className="hover:bg-surface-soft transition-colors">
                                 <td className="py-5 px-4 font-semibold text-dark">Available</td>
-                                <td className="py-5 px-4 font-medium"><span className="text-success mr-2">✓</span>24/7/365</td>
+                                <td className="py-5 px-4 font-medium"><span className="text-success mr-2">✓</span>24/7/365 from £157/mo</td>
                                 <td className="py-5 px-4 text-text">Business hours mostly</td>
                                 <td className="py-5 px-4 text-text">Always on, rarely answered</td>
                             </tr>

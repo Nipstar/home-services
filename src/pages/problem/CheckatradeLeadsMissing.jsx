@@ -19,7 +19,7 @@ export default function CheckatradeLeadsMissing() {
                 "The average cost per lead on platforms like Checkatrade is rising every year",
                 "Customers using directories often contact up to 5 trades at once — speed is the only differentiator",
                 "Platforms track your response rate, and failing to answer calls can negatively impact your ranking or reviews",
-                "A £97/mo AI voice agent ensures you capture 100% of the leads you're already paying for, instantly dropping your cost-per-acquisition"
+                "An AI voice agent with 24/7 cover (£157/mo) answers the leads you're already paying for, whatever time they ring, dropping your cost-per-acquisition"
             ]}
         />
     );

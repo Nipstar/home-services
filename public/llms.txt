@@ -17,17 +17,17 @@ Help UK tradespeople (plumbers, electricians, builders, etc.) capture every cust
 - Booking and appointment capture
 - SMS/email lead summaries
 - GDPR compliant
-- From £97/month, no contracts
+- From £97/month (business hours) or £157/month (24/7), no contracts
 - Free 7-day trial
 
 ## Main Navigation Structure
 
 ### Primary Pages
 - Home: / - Main landing page with hero, features, testimonials
-- Pricing: /pricing - Three pricing tiers (Starter, Professional, Premium)
+- Pricing: /pricing - Three pricing tiers (Starter, Professional, Growth)
 - How It Works: /how-ai-voice-agents-work - Step-by-step explanation
 - All Trades: /trades - Grid of all supported trades
-- Contact: /contact - Contact form with n8n webhook integration
+- Contact: /contact - Contact form
 - Blog: /blog - Trade business advice and guides
 
 ### Trade-Specific Pages (15 trades)
@@ -55,7 +55,7 @@ Each trade has a dedicated landing page at /ai-voice-agent-for-{trade-slug}:
 - /compare/answering-service-prices
 
 ### Problem-Awareness Pages
-- /missed-call-statistics
+- /missed-calls-costing-tradesmen-money
 - /ai-voice-agent-vs-call-centre
 
 ### Legal Pages
@@ -66,8 +66,9 @@ Each trade has a dedicated landing page at /ai-voice-agent-for-{trade-slug}:
 
 ### Pricing Tiers
 1. Starter: £97/month - Up to 100 conversation minutes, business hours
-2. Professional: £197/month - Up to 300 minutes, 24/7 availability (MOST POPULAR)
-3. Premium: £397/month - Up to 800 minutes, priority support, custom integrations
+2. Professional: £157/month - Up to 200 conversation minutes, 24/7 availability (MOST POPULAR)
+3. Growth: £217/month - Up to 360 conversation minutes, 24/7 availability, priority support, advanced integrations
+Extra usage: 15p per additional minute
 
 ### Demo Numbers (Live AI agents to try)
 - Electrical: 07782 214455 (Bolt Electrical AI Reception)
@@ -79,7 +80,6 @@ Each trade has a dedicated landing page at /ai-voice-agent-for-{trade-slug}:
 ### Contact Information
 - Company: Antek Automation, Hampshire, UK
 - Response time: Within 1 hour during business days
-- Contact form webhook: https://antekauto.app.n8n.cloud/webhook/90d94d55-bb16-4201-9cd3-a594464f45be
 
 ## Technical Stack
 - React 19 + Vite 7
@@ -145,5 +145,5 @@ Each trade has a dedicated landing page at /ai-voice-agent-for-{trade-slug}:
 - Demo booking: https://cal.com/antek-automation/30min
 
 ---
-Last updated: 2025-02-21
+Last updated: 2026-12-23
 Maintained by: Antek Automation
