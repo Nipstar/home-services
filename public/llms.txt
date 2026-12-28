@@ -5,8 +5,8 @@
 ## Key facts
 
 - Who it's for: UK sole traders and small trade firms who miss calls while they're on a job
-- Starter: £97 a month, 120 minutes, 24/7 call answering, screening and summaries
-- Standard: £198 a month, 240 minutes, everything in Starter plus CRM and API integrations
+- Starter: £97 a month, 200 minutes, 24/7 call answering, screening and summaries
+- Standard: £198 a month, 500 minutes, everything in Starter plus CRM and API integrations
 - Pro: quoted, custom minutes, everything in Standard plus workflow automations
 - Setup: one-off, from £497, or free with a 12-month commitment on Starter or Standard
 - Extra usage: 18p a minute
