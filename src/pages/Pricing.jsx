@@ -78,7 +78,7 @@ export default function Pricing() {
                         <div>
                             <h3 className="font-semibold text-dark text-lg mb-2">What's a minute?</h3>
                             <p className="text-text text-sm max-w-xl mx-auto">
-                                A minute of actual conversation. 15-second spam calls barely dent your allowance. 120 minutes is roughly 60-95 typical calls per month.
+                                A minute of actual conversation. 15-second spam calls barely dent your allowance. 200 minutes is roughly 100-160 typical calls per month.
                             </p>
                         </div>
                         <div>

@@ -15,7 +15,7 @@ export default function AnsweringServicePrices() {
                 "Traditional Call Centre"
             ]}
             tableRows={[
-                { feature: "Base Retainer", ai: "From £97/month with 120 minutes", competitor1: "£15 - £50/month" },
+                { feature: "Base Retainer", ai: "From £97/month with 200 minutes", competitor1: "£15 - £50/month" },
                 { feature: "Per-Call Fees", ai: "None", competitor1: "£1.00 to £2.50 per call answered" },
                 { feature: "Per-Minute Fees", ai: "None within your plan's minutes, then 18p a minute", competitor1: "Extra 90p per minute after the first minute" },
                 { feature: "Out-of-Hours Surplus", ai: "None. Every plan covers 24/7", competitor1: "Often double rate for evenings/weekends" },

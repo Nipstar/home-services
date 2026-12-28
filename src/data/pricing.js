@@ -9,11 +9,11 @@ export const plans = [
         name: 'Starter',
         price: 97,
         setup: 'from £497',
-        description: '120 minutes a month, then 18p a minute',
+        description: '200 minutes a month, then 18p a minute',
         badge: null,
         highlighted: false,
         features: [
-            '120 call minutes a month',
+            '200 call minutes a month',
             'Calls answered 24/7, including weekends and bank holidays',
             'Callers screened and details captured',
             'A summary of every call by text or email',
@@ -25,11 +25,11 @@ export const plans = [
         name: 'Standard',
         price: 198,
         setup: 'from £497',
-        description: '240 minutes a month, then 18p a minute',
+        description: '500 minutes a month, then 18p a minute',
         badge: 'Popular',
         highlighted: true,
         features: [
-            '240 call minutes a month',
+            '500 call minutes a month',
             'Everything in Starter',
             'CRM and API integrations',
         ],
@@ -66,7 +66,7 @@ export const chatbot = {
 };
 
 export const featureComparison = [
-    { feature: 'Minutes included each month', starter: '120', standard: '240', pro: 'Custom' },
+    { feature: 'Minutes included each month', starter: '200', standard: '500', pro: 'Custom' },
     { feature: 'Extra minutes', starter: '18p', standard: '18p', pro: 'Quoted' },
     { feature: '24/7 call answering', starter: true, standard: true, pro: true },
     { feature: 'Call screening', starter: true, standard: true, pro: true },

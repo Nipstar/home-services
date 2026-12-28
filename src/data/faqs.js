@@ -3,7 +3,7 @@ export const howItWorksFaqs = [
     { q: "I'm not techy at all — can I set this up?", a: "If you can answer a phone call, you can use this. We handle setup. Takes 24 to 48 hours." },
     { q: "What if someone has a genuine emergency?", a: "You set the rules. Burst pipe or no heating with a baby = immediate alert/patch-through." },
     { q: "What if the AI can't answer a question?", a: "It's honest: 'I don't have that info, but I'll make sure Dave gets back to you today.' Takes details, flags it." },
-    { q: "How much does it cost?", a: "From £97 a month with 120 minutes and 24/7 cover, or £198 a month with 240 minutes and CRM integrations. Setup is a one-off fee from £497. No contracts, just 30 days' notice." },
+    { q: "How much does it cost?", a: "From £97 a month with 200 minutes and 24/7 cover, or £198 a month with 500 minutes and CRM integrations. Setup is a one-off fee from £497. No contracts, just 30 days' notice." },
     { q: "Can it book appointments in my diary?", a: "Yes. It books appointments into your calendar, or captures the details for you to book manually. Links to a CRM or job software such as Tradify or ServiceM8 come with the Standard plan." },
     { q: "What about GDPR?", a: "Fully compliant. Encrypted. UK/EU servers. You control what's recorded and retention." },
     { q: "I already pay for an answering service — why switch?", a: "Traditional services: £1-2/call, generic operators, business hours only. AI: flat monthly fee, knows your trade, with 24/7 cover from £97/mo plus one-off setup." }
